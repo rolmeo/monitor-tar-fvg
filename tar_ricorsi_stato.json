@@ -1,5 +1,5 @@
 {
-  "ultimo_numero": 486,
+  "ultimo_numero": 487,
   "ricorsi_monitorati": {
     "2026_99": {
       "nrg": "2026000099",
@@ -838,9 +838,11 @@
       "discussioni": [
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 1"
       ],
-      "provvedimenti_collegiali": [],
+      "provvedimenti_collegiali": [
+        "SENTENZA | MICELLI CLAUDIA | 01/12/2026 | 18/11/2026 | UP | DICHIARA INAMMISSIBILE"
+      ],
       "provvedimenti_monocratici": [],
-      "data_rilevazione": "19/11/2026 15:40",
+      "data_rilevazione": "01/12/2026 19:37",
       "ts_eventi": {
         "CONTRIBUTO UNIFICATO | 2026001617 | RICORRENTE PRINCIPALE | 28/04/2026": "28/04/2026 10:04",
         "18/11/2026 | UDIENZA PUBBLICA |  | DA ASSEGNARE MAGISTRATO | Merito | ": "09/09/2026 16:07",
@@ -854,7 +856,8 @@
         "18/11/2026 | UDIENZA PUBBLICA |  | CLAUDIA MICELLI | Merito | 1": "12/11/2026 13:23",
         "ALTRO | 2026004077 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 1": "18/11/2026 18:57",
-        "DOCUMENTI | 2026004112 | RICORRENTE PRINCIPALE | 19/11/2026": "19/11/2026 15:40"
+        "DOCUMENTI | 2026004112 | RICORRENTE PRINCIPALE | 19/11/2026": "19/11/2026 15:40",
+        "SENTENZA | MICELLI CLAUDIA | 01/12/2026 | 18/11/2026 | UP | DICHIARA INAMMISSIBILE": "01/12/2026 19:37"
       }
     },
     "2026_126": {
