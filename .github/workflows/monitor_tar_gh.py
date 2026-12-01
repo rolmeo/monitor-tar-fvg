@@ -16,6 +16,12 @@ GH_TOKEN = os.environ.get("GH_TOKEN", "")
 GH_REPO = os.environ.get("GH_REPO", "")
 STATO_FILE = "tar_stato.json"
 DASHBOARD_FILE = "dashboard_data.json"
+# Allineato a monitor_tar.py locale il 01/12/2026:
+# finestra di piu' giorni (i passaggi del cloud possono distare anche 6-10 ore o piu'),
+# chiave NRG + numero provvedimento, primo avvio della nuova versione senza notifiche.
+GIORNI_FINESTRA = 7
+GIORNI_PRIMO_AVVIO = 14
+VERSIONE_STATO = 2
 
 # ============================================================
 # URL
@@ -53,7 +59,12 @@ COLUMNS = [
 
 
 def ora_locale():
-    return datetime.now(timezone.utc) + timedelta(hours=2)
+    # Ora italiana con cambio legale/solare automatico (prima: UTC+2 fisso)
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Rome")).replace(tzinfo=None)
+    except Exception:
+        return datetime.now(timezone.utc) + timedelta(hours=1)
 
 
 def inizializza_sessione():
@@ -81,14 +92,15 @@ def inizializza_sessione():
         return False
 
 
-def get_dates():
+def get_dates(giorni=GIORNI_FINESTRA):
     oggi = ora_locale()
-    ieri = oggi - timedelta(days=1)
-    return ieri.strftime("%Y-%m-%d"), oggi.strftime("%Y-%m-%d")
+    inizio = oggi - timedelta(days=giorni)
+    return inizio.strftime("%Y-%m-%d"), oggi.strftime("%Y-%m-%d")
 
 
-def fetch_provvedimenti(tipo):
-    date_from, date_to = get_dates()
+def fetch_provvedimenti(tipo, giorni=GIORNI_FINESTRA):
+    """Restituisce la lista dei provvedimenti, oppure None in caso di errore."""
+    date_from, date_to = get_dates(giorni)
     additional_info = json.dumps({
         "schema": "TAR_TRIESTE",
         "type": tipo,
@@ -116,7 +128,7 @@ def fetch_provvedimenti(tipo):
         "columns": COLUMNS,
         "order": [{"column": 6, "dir": "desc"}, {"column": 5, "dir": "desc"}],
         "start": 0,
-        "length": 100,
+        "length": 500,
         "search": {"value": "", "regex": False},
         "additionalInfo": additional_info,
     }
@@ -136,14 +148,14 @@ def fetch_provvedimenti(tipo):
         resp.raise_for_status()
         if not resp.text.strip():
             print("[WARN] Risposta vuota per " + tipo)
-            return []
+            return None
         data = resp.json()
         risultati = data.get("data", [])
         print("[INFO] " + tipo + ": " + str(len(risultati)) + " provvedimenti trovati")
         return risultati
     except Exception as e:
         print("[ERRORE] " + tipo + ": " + str(e))
-        return []
+        return None
 
 
 def carica_stato():
@@ -188,13 +200,18 @@ def invia_telegram(messaggio):
         print("[ERRORE] Telegram: " + str(e))
 
 
+def chiave(p):
+    # NRG + numero provvedimento: un secondo provvedimento sullo stesso ricorso e' una novita'
+    return str(p.get("nrgFascicolo", "")) + "_" + str(p.get("numProvvedimento", ""))
+
+
 def estrai_ids(provvedimenti):
-    return [p.get("nrgFascicolo", "") for p in provvedimenti if p.get("nrgFascicolo")]
+    return [chiave(p) for p in provvedimenti if p.get("nrgFascicolo")]
 
 
 def controlla_nuovi(nuovi, visti):
     ids_visti = set(visti)
-    return [p for p in nuovi if p.get("nrgFascicolo") not in ids_visti]
+    return [p for p in nuovi if p.get("nrgFascicolo") and chiave(p) not in ids_visti]
 
 
 def formatta_messaggio(tipo, provvedimenti):
@@ -386,31 +403,45 @@ def pubblica_su_github(filepath):
 def main():
     print("[INFO] Avvio controllo provvedimenti: " + ora_locale().strftime("%d/%m/%Y %H:%M"))
     stato = carica_stato()
+    stato.setdefault("collegiale", [])
+    stato.setdefault("monocratico", [])
+    primo_avvio = stato.get("versione") != VERSIONE_STATO
+    giorni = GIORNI_PRIMO_AVVIO if primo_avvio else GIORNI_FINESTRA
 
     if not inizializza_sessione():
         print("[ERRORE] Impossibile connettersi al sito")
         return
 
-    prov_collegiali = fetch_provvedimenti("COLLEGIALE")
-    nuovi_collegiali = controlla_nuovi(prov_collegiali, stato["collegiale"])
-    if nuovi_collegiali:
-        invia_telegram(formatta_messaggio("COLLEGIALI", nuovi_collegiali))
+    prov_collegiali = fetch_provvedimenti("COLLEGIALE", giorni)
+    prov_monocratici = fetch_provvedimenti("MONOCRATICO", giorni)
 
-    prov_monocratici = fetch_provvedimenti("MONOCRATICO")
-    nuovi_monocratici = controlla_nuovi(prov_monocratici, stato["monocratico"])
-    if nuovi_monocratici:
-        invia_telegram(formatta_messaggio("MONOCRATICI", nuovi_monocratici))
+    nuovi_collegiali, nuovi_monocratici = [], []
+    if primo_avvio:
+        print("[INFO] Primo avvio della nuova versione: finestra di " + str(giorni) +
+              " giorni, stato inizializzato SENZA notifiche")
+    else:
+        if prov_collegiali:
+            nuovi_collegiali = controlla_nuovi(prov_collegiali, stato["collegiale"])
+            if nuovi_collegiali:
+                invia_telegram(formatta_messaggio("COLLEGIALI", nuovi_collegiali))
+        if prov_monocratici:
+            nuovi_monocratici = controlla_nuovi(prov_monocratici, stato["monocratico"])
+            if nuovi_monocratici:
+                invia_telegram(formatta_messaggio("MONOCRATICI", nuovi_monocratici))
 
     if prov_collegiali:
         stato["collegiale"] = estrai_ids(prov_collegiali)
     if prov_monocratici:
         stato["monocratico"] = estrai_ids(prov_monocratici)
+    # Migrazione completa solo se entrambe le interrogazioni hanno risposto
+    if primo_avvio and prov_collegiali is not None and prov_monocratici is not None:
+        stato["versione"] = VERSIONE_STATO
 
     salva_stato(stato)
 
-    # Aggiorna dashboard
+    # Aggiorna dashboard (accumulo cumulativo, non cancella mai i vecchi)
     ha_variazioni = bool(nuovi_collegiali or nuovi_monocratici)
-    aggiorna_dashboard(prov_collegiali, prov_monocratici, ha_variazioni)
+    aggiorna_dashboard(prov_collegiali or [], prov_monocratici or [], ha_variazioni)
 
     print("[INFO] Fine. Nuovi: " + str(len(nuovi_collegiali)) + " collegiali, " + str(len(nuovi_monocratici)) + " monocratici")
 
