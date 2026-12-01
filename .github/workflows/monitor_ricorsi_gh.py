@@ -229,31 +229,70 @@ def invia_telegram(messaggio):
         print("[ERRORE] Telegram: " + str(e))
 
 
+_STATO_CARICATO = {"firma": None, "remoto": None}
+
+
+def _senza_meta(d):
+    if isinstance(d, dict):
+        return {k: v for k, v in d.items() if k != "_salvato"}
+    return d
+
+
+def _firma(d):
+    return json.dumps(_senza_meta(d), sort_keys=True, ensure_ascii=False)
+
+
+def _leggi_stato_da_github():
+    if not GH_TOKEN or not GH_REPO:
+        return None
+    try:
+        api_url = "https://api.github.com/repos/" + GH_REPO + "/contents/" + STATO_FILE
+        headers = {"Authorization": "token " + GH_TOKEN, "Accept": "application/vnd.github.v3+json"}
+        resp = requests.get(api_url, headers=headers, timeout=10)
+        if resp.status_code == 200:
+            j = resp.json()
+            if j.get("content"):
+                return json.loads(base64.b64decode(j["content"]).decode("utf-8"))
+            return json.loads(requests.get(j["download_url"], timeout=15).text)
+    except Exception as e:
+        print("[WARN] Impossibile caricare stato da GitHub: " + str(e))
+    return None
+
+
 def carica_stato():
+    # Memoria condivisa con il giro locale (PC), dal 01/12/2026: si confrontano la copia
+    # in cache e quella su GitHub (scritta anche dal PC) e si usa la piu' recente
+    # (campo "_salvato", ora UTC dell'ultima modifica). Cosi' una novita' gia' notificata
+    # dal PC non viene rinotificata dal cloud, e viceversa.
+    locale = None
     if os.path.exists(STATO_FILE):
-        with open(STATO_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    if GH_TOKEN and GH_REPO:
         try:
-            api_url = "https://api.github.com/repos/" + GH_REPO + "/contents/" + STATO_FILE
-            headers = {"Authorization": "token " + GH_TOKEN, "Accept": "application/vnd.github.v3+json"}
-            resp = requests.get(api_url, headers=headers, timeout=10)
-            if resp.status_code == 200:
-                import base64 as b64
-                contenuto = b64.b64decode(resp.json()["content"]).decode("utf-8")
-                stato = json.loads(contenuto)
-                with open(STATO_FILE, "w", encoding="utf-8") as f:
-                    json.dump(stato, f, ensure_ascii=False, indent=2)
-                print("[INFO] " + STATO_FILE + " caricato da GitHub")
-                return stato
+            with open(STATO_FILE, "r", encoding="utf-8") as f:
+                locale = json.load(f)
         except Exception as e:
-            print("[WARN] Impossibile caricare stato da GitHub: " + str(e))
-    return {"ultimo_numero": 120, "ricorsi_monitorati": {}}
+            print("[WARN] Stato in cache illeggibile: " + str(e))
+    remoto = _leggi_stato_da_github()
+    scelto = locale
+    if remoto is not None and (locale is None or
+                               str(remoto.get("_salvato", "")) > str(locale.get("_salvato", ""))):
+        scelto = remoto
+        print("[INFO] " + STATO_FILE + ": uso la copia su GitHub (salvata " +
+              str(remoto.get("_salvato", "?")) + ")")
+    if scelto is None:
+        scelto = {"ultimo_numero": 120, "ricorsi_monitorati": {}}
+    _STATO_CARICATO["firma"] = _firma(scelto)
+    _STATO_CARICATO["remoto"] = remoto
+    return scelto
 
 
 def salva_stato(stato):
+    if _firma(stato) != _STATO_CARICATO["firma"] or not stato.get("_salvato"):
+        stato["_salvato"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     with open(STATO_FILE, "w", encoding="utf-8") as f:
         json.dump(stato, f, ensure_ascii=False, indent=2)
+    remoto = _STATO_CARICATO["remoto"]
+    if remoto is not None and json.dumps(remoto, sort_keys=True) == json.dumps(stato, sort_keys=True):
+        return  # GitHub ha gia' questa versione
     pubblica_su_github(STATO_FILE)
 
 
