@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "01/12/2026 12:31",
-  "ultimo_controllo": "01/12/2026 12:31",
+  "ultimo_aggiornamento": "01/12/2026 12:34",
+  "ultimo_controllo": "01/12/2026 12:34",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -6965,6 +6965,96 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "RESPINGE DICHIARA INAMMISSIBILE ACCOGLIE SUI MOTIVI AGGIUNTI   ",
       "nomeFile": "202600583_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600106",
+      "sezione": "1",
+      "parte": "DAMAT SRLS",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600613",
+      "dataPubblicazione": "01/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA INAMMISSIBILE     ",
+      "nomeFile": "202600613_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600123",
+      "sezione": "1",
+      "parte": "CONDOMINIO MARINELLA IN PERS. AMMINISTRATORE GEOM. F. AMBROSIO",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600612",
+      "dataPubblicazione": "01/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA INAMMISSIBILE     ",
+      "nomeFile": "202600612_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600115",
+      "sezione": "1",
+      "parte": "M.S.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "21/10/2026",
+      "numProvvedimento": "202600611",
+      "dataPubblicazione": "26/11/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA CESSATA MATERIA DEL CONTENDERE     ",
+      "nomeFile": "202600611_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600116",
+      "sezione": "1",
+      "parte": "G.M.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "21/10/2026",
+      "numProvvedimento": "202600610",
+      "dataPubblicazione": "26/11/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA CESSATA MATERIA DEL CONTENDERE     ",
+      "nomeFile": "202600610_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600117",
+      "sezione": "1",
+      "parte": "M.W.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600609",
+      "dataPubblicazione": "26/11/2026",
+      "tipoProvvedimento": "ORDINANZA COLLEGIALE",
+      "codiceTipoProvvedimento": "08",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA INTERROTTO     ",
+      "nomeFile": "202600609_08.xml"
+    },
+    {
+      "nrgFascicolo": "202600288",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "CC",
+      "dataUdienza": "21/10/2026",
+      "numProvvedimento": "202600608",
+      "dataPubblicazione": "26/11/2026",
+      "tipoProvvedimento": "DECRETO COLLEGIALE",
+      "codiceTipoProvvedimento": "36",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DISPONE     ",
+      "nomeFile": "202600608_36.xml"
     }
   ],
   "provvedimenti_monocratici": [
