@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "02/12/2026 16:48",
-  "ultimo_controllo": "02/12/2026 16:48",
+  "ultimo_aggiornamento": "02/12/2026 16:50",
+  "ultimo_controllo": "02/12/2026 16:50",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7055,6 +7055,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "DISPONE     ",
       "nomeFile": "202600608_36.xml"
+    },
+    {
+      "nrgFascicolo": "202600140",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600614",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "ORDINANZA COLLEGIALE",
+      "codiceTipoProvvedimento": "08",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "INTERLOCUTORIO/A FISSA UDIENZA PUBBLICA    ",
+      "nomeFile": "202600614_08.xml"
     }
   ],
   "provvedimenti_monocratici": [
