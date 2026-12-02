@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "02/12/2026 16:52",
-  "ultimo_controllo": "02/12/2026 16:52",
+  "ultimo_aggiornamento": "02/12/2026 16:53",
+  "ultimo_controllo": "02/12/2026 16:53",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7867,6 +7867,36 @@
       "presidente": null,
       "esito": "DICHIARA ESTINTO      ",
       "nomeFile": "202600014_07.xml"
+    },
+    {
+      "nrgFascicolo": "202400366",
+      "sezione": "1",
+      "parte": null,
+      "tipoUdienza": null,
+      "dataUdienza": null,
+      "numProvvedimento": "202600016",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "DECRETO DECISORIO",
+      "codiceTipoProvvedimento": "07",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": null,
+      "esito": "DICHIARA PERENZIONE      ",
+      "nomeFile": "202600016_07.xml"
+    },
+    {
+      "nrgFascicolo": "202500712",
+      "sezione": "1",
+      "parte": null,
+      "tipoUdienza": null,
+      "dataUdienza": null,
+      "numProvvedimento": "202600015",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "DECRETO DECISORIO",
+      "codiceTipoProvvedimento": "07",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": null,
+      "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE      ",
+      "nomeFile": "202600015_07.xml"
     }
   ],
   "ultima_variazione": "01/12/2026 19:37"
