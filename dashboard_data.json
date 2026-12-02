@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "02/12/2026 09:10",
-  "ultimo_controllo": "02/12/2026 09:10",
+  "ultimo_aggiornamento": "02/12/2026 09:12",
+  "ultimo_controllo": "02/12/2026 09:12",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7822,6 +7822,21 @@
       "presidente": null,
       "esito": "RESPINGE  FISSA CAMERA DI CONSIGLIO    ",
       "nomeFile": "202600173_06.xml"
+    },
+    {
+      "nrgFascicolo": "202600487",
+      "sezione": "1",
+      "parte": null,
+      "tipoUdienza": null,
+      "dataUdienza": null,
+      "numProvvedimento": "202600175",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "DECRETO CAUTELARE",
+      "codiceTipoProvvedimento": "06",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": null,
+      "esito": "ACCOGLIE  FISSA CAMERA DI CONSIGLIO    ",
+      "nomeFile": "202600175_06.xml"
     }
   ],
   "ultima_variazione": "01/12/2026 19:37"
