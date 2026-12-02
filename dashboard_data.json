@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "02/12/2026 17:13",
-  "ultimo_controllo": "02/12/2026 17:13",
+  "ultimo_aggiornamento": "02/12/2026 17:15",
+  "ultimo_controllo": "02/12/2026 17:15",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7927,6 +7927,21 @@
       "presidente": null,
       "esito": "DICHIARA PERENZIONE      ",
       "nomeFile": "202600017_07.xml"
+    },
+    {
+      "nrgFascicolo": "202600236",
+      "sezione": "1",
+      "parte": null,
+      "tipoUdienza": null,
+      "dataUdienza": null,
+      "numProvvedimento": "202600019",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "DECRETO DECISORIO",
+      "codiceTipoProvvedimento": "07",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": null,
+      "esito": "DICHIARA ESTINTO      ",
+      "nomeFile": "202600019_07.xml"
     }
   ],
   "ultima_variazione": "01/12/2026 19:37"
