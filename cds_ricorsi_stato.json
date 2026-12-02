@@ -103,13 +103,10 @@
       "discussioni": [
         "14/04/2026 | CAMERA DI CONSIGLIO | DISCUSSO | LAURA MARZANO | Giudizio Cautelare | 17"
       ],
-      "provvedimenti_collegiali": [
-        "ORDINANZA CAUTELARE | MARZANO LAURA | 16/04/2026 | 14/04/2026 | CC | RESPINGE"
-      ],
+      "provvedimenti_collegiali": [],
       "provvedimenti_monocratici": [
         "DECRETO CAUTELARE | CONTESSA CLAUDIO | 13/03/2026 | RESPINGE FISSA CAMERA DI CONSIGLIO"
       ],
-      "data_rilevazione": "22/08/2026 23:32",
       "ts_eventi": {
         "14/04/2026 | CAMERA DI CONSIGLIO |  | LAURA MARZANO | Giudizio Cautelare | ": "31/03/2026 12:58",
         "14/04/2026 | CAMERA DI CONSIGLIO |  | LAURA MARZANO | Giudizio Cautelare | 17": "07/04/2026 10:36",
@@ -119,7 +116,8 @@
         "ALTRO | 2026027423 | CONTROINTERESSATO | 13/04/2026": "13/04/2026 12:38",
         "14/04/2026 | CAMERA DI CONSIGLIO | DISCUSSO | LAURA MARZANO | Giudizio Cautelare | 17": "14/04/2026 09:52",
         "ORDINANZA CAUTELARE | MARZANO LAURA | 16/04/2026 | 14/04/2026 | CC | RESPINGE": "22/08/2026 23:32"
-      }
+      },
+      "data_rilevazione": "02/12/2026 20:13"
     },
     "2026_2696": {
       "nrg": "2026002696",
@@ -349,5 +347,5 @@
       }
     }
   },
-  "_salvato": "2026-12-01T18:44:16Z"
+  "_salvato": "2026-12-02T19:13:34Z"
 }
