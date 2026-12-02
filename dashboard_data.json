@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "02/12/2026 16:50",
-  "ultimo_controllo": "02/12/2026 16:50",
+  "ultimo_aggiornamento": "02/12/2026 16:52",
+  "ultimo_controllo": "02/12/2026 16:52",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7852,6 +7852,21 @@
       "presidente": null,
       "esito": "ACCOGLIE  FISSA CAMERA DI CONSIGLIO    ",
       "nomeFile": "202600175_06.xml"
+    },
+    {
+      "nrgFascicolo": "202500687",
+      "sezione": "1",
+      "parte": null,
+      "tipoUdienza": null,
+      "dataUdienza": null,
+      "numProvvedimento": "202600014",
+      "dataPubblicazione": "02/12/2026",
+      "tipoProvvedimento": "DECRETO DECISORIO",
+      "codiceTipoProvvedimento": "07",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": null,
+      "esito": "DICHIARA ESTINTO      ",
+      "nomeFile": "202600014_07.xml"
     }
   ],
   "ultima_variazione": "01/12/2026 19:37"
