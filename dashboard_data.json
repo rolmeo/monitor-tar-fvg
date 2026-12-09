@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "09/12/2026 09:07",
-  "ultimo_controllo": "09/12/2026 09:07",
+  "ultimo_aggiornamento": "09/12/2026 09:09",
+  "ultimo_controllo": "09/12/2026 09:09",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7190,6 +7190,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "DICHIARA CESSATA MATERIA DEL CONTENDERE     ",
       "nomeFile": "202600617_20.xml"
+    },
+    {
+      "nrgFascicolo": "202600212",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "CC",
+      "dataUdienza": "05/11/2026",
+      "numProvvedimento": "202600618",
+      "dataPubblicazione": "09/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600618_20.xml"
     }
   ],
   "provvedimenti_monocratici": [
