@@ -1528,8 +1528,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "09/12/2026 09:05",
-  "ultimo_controllo": "09/12/2026 09:05",
+  "ultimo_aggiornamento": "09/12/2026 09:07",
+  "ultimo_controllo": "09/12/2026 09:07",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7175,6 +7175,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "RESPINGE     ",
       "nomeFile": "202600178_05.xml"
+    },
+    {
+      "nrgFascicolo": "202600447",
+      "sezione": "1",
+      "parte": "DFDS DENİZCİLİK VE TAŞIMACILIK A.Ş",
+      "tipoUdienza": "CC",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600617",
+      "dataPubblicazione": "09/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA CESSATA MATERIA DEL CONTENDERE     ",
+      "nomeFile": "202600617_20.xml"
     }
   ],
   "provvedimenti_monocratici": [
