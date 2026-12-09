@@ -876,10 +876,11 @@
         "09/04/2026 | CAMERA DI CONSIGLIO | DISCUSSO | MANUELA SINIGOI | Giudizio Cautelare | 4"
       ],
       "provvedimenti_collegiali": [
+        "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 10/04/2026 | 09/04/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
       "provvedimenti_monocratici": [],
-      "data_rilevazione": "21/10/2026 16:19",
+      "data_rilevazione": "09/12/2026 09:34",
       "ts_eventi": {
         "ATTO DI COSTITUZIONE | 2026001245 | AMMINISTRAZIONE INTIMATA | 21/03/2026": "21/03/2026 14:50",
         "ATTO DI COSTITUZIONE | 2026001352 | AMMINISTRAZIONE INTIMATA | 01/04/2026": "01/04/2026 12:34",
@@ -913,7 +914,8 @@
         "MEMORIA DI REPLICA | 2026003470 | RICORRENTE PRINCIPALE | 30/09/2026": "30/09/2026 12:13",
         "MEMORIA DI REPLICA | 2026003469 | CONTROINTERESSATO | 30/09/2026": "30/09/2026 12:13",
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 10": "16/10/2026 12:41",
-        "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 10": "21/10/2026 16:19"
+        "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 10": "21/10/2026 16:19",
+        "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "09/12/2026 09:34"
       }
     },
     {
@@ -1528,8 +1530,8 @@
       }
     }
   ],
-  "ultimo_aggiornamento": "09/12/2026 09:33",
-  "ultimo_controllo": "09/12/2026 09:33",
+  "ultimo_aggiornamento": "09/12/2026 09:34",
+  "ultimo_controllo": "09/12/2026 09:34",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -7205,6 +7207,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "RESPINGE     ",
       "nomeFile": "202600618_20.xml"
+    },
+    {
+      "nrgFascicolo": "202600126",
+      "sezione": "1",
+      "parte": "DITTA INDIVIDUALE GIGANTE GIANCARLO",
+      "tipoUdienza": "UP",
+      "dataUdienza": "21/10/2026",
+      "numProvvedimento": "202600619",
+      "dataPubblicazione": "09/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE    ",
+      "nomeFile": "202600619_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
