@@ -101,7 +101,8 @@
           "data": "27/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600039_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600039_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600039_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600099_202600039_05.html"
         }
       ],
       "parti_avvocati": {
@@ -210,7 +211,8 @@
           "data": "15/06/2026",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE",
           "file": "202600068_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600068_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600068_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600100_202600068_05.html"
         },
         {
           "num": "38/2026",
@@ -218,7 +220,8 @@
           "data": "27/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600038_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600038_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600038_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600100_202600038_05.html"
         }
       ],
       "parti_avvocati": {
@@ -356,7 +359,8 @@
           "data": "11/12/2026",
           "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE RESPINGE SUI MOTIVI AGGIUNTI IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600623_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600623_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600623_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600080_202600623_01.html"
         },
         {
           "num": "27/2026",
@@ -364,7 +368,8 @@
           "data": "02/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600027_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600027_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600027_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600080_202600027_05.html"
         }
       ],
       "parti_avvocati": {
@@ -1137,7 +1142,8 @@
           "data": "19/11/2026",
           "esito": "DICHIARA ESTINTO",
           "file": "202600573_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600573_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600573_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600120_202600573_01.html"
         },
         {
           "num": "36/2026",
@@ -1145,7 +1151,8 @@
           "data": "27/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600036_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600036_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600036_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600120_202600036_05.html"
         }
       ],
       "parti_avvocati": {
@@ -1237,7 +1244,8 @@
           "data": "23/11/2026",
           "esito": "DICHIARA ESTINTO",
           "file": "202600577_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600577_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600577_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600121_202600577_01.html"
         },
         {
           "num": "37/2026",
@@ -2829,8 +2837,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "12/12/2026 10:55",
-  "ultimo_controllo": "12/12/2026 10:55",
+  "ultimo_aggiornamento": "12/12/2026 10:58",
+  "ultimo_controllo": "12/12/2026 10:58",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
