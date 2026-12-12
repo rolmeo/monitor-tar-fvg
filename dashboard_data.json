@@ -496,7 +496,8 @@
           "data": "09/12/2026",
           "esito": "ACCOGLIE DICHIARA INAMMISSIBILE RESPINGE",
           "file": "202600621_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600621_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600621_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600074_202600621_01.html"
         },
         {
           "num": "35/2026",
@@ -504,7 +505,8 @@
           "data": "27/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600035_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600035_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600035_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600074_202600035_05.html"
         }
       ],
       "parti_avvocati": {
@@ -615,7 +617,8 @@
           "data": "05/08/2026",
           "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE RESPINGE",
           "file": "202600365_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600365_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600365_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600051_202600365_01.html"
         },
         {
           "num": "16/2026",
@@ -623,7 +626,8 @@
           "data": "11/02/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600016_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600016_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600016_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600051_202600016_05.html"
         }
       ],
       "parti_avvocati": {
@@ -746,7 +750,8 @@
           "data": "05/08/2026",
           "esito": "RESPINGE DICHIARA INAMMISSIBILE",
           "file": "202600361_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600361_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600361_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500689_202600361_01.html"
         },
         {
           "num": "3/2026",
@@ -754,7 +759,8 @@
           "data": "14/01/2026",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202600003_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600003_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600003_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500689_202600003_05.html"
         }
       ],
       "parti_avvocati": {
@@ -843,7 +849,8 @@
           "data": "29/06/2026",
           "esito": "RESPINGE",
           "file": "202600321_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600321_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600321_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500686_202600321_01.html"
         },
         {
           "num": "2/2026",
@@ -851,7 +858,8 @@
           "data": "14/01/2026",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202600002_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600002_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600002_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500686_202600002_05.html"
         }
       ],
       "parti_avvocati": {
@@ -2821,8 +2829,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "12/12/2026 10:54",
-  "ultimo_controllo": "12/12/2026 10:54",
+  "ultimo_aggiornamento": "12/12/2026 10:55",
+  "ultimo_controllo": "12/12/2026 10:55",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
