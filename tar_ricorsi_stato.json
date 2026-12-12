@@ -1,5 +1,5 @@
 {
-  "ultimo_numero": 500,
+  "ultimo_numero": 503,
   "ricorsi_monitorati": {
     "2026_99": {
       "nrg": "2026000099",
@@ -59,7 +59,9 @@
       "provvedimenti_collegiali": [
         "ORDINANZA CAUTELARE | BUSICO DANIELE | 27/03/2026 | 24/03/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 25/02/2026 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "18/11/2026 18:57",
       "ts_eventi": {
         "MEMORIA | 2026001230 | CONTROINTERESSATO | 21/03/2026": "21/03/2026 09:29",
@@ -90,6 +92,45 @@
         "18/11/2026 | UDIENZA PUBBLICA |  | DANIELE BUSICO | Merito | 2": "12/11/2026 13:23",
         "ALTRO | 2026004075 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 2": "18/11/2026 18:57"
+      },
+      "testi": [
+        {
+          "num": "39/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600039_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600039_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Meotto Giuseppe s.r.l.",
+            "avvocati": [
+              "Massimo Carlin",
+              "Alessia Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "della Fast Eat Italy s.r.l.",
+            "avvocati": [
+              "Mattia Matarazzo"
+            ]
+          }
+        ],
+        "fonte": "Ordinanza cautelare n. 39/2026 del 27/03/2026",
+        "file": "202600039_05.xml"
       }
     },
     "2026_100": {
@@ -153,10 +194,60 @@
         "ORDINANZA CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 15/06/2026 | 04/06/2026 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE",
         "ORDINANZA CAUTELARE | MICELLI CLAUDIA | 27/03/2026 | 24/03/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 01/05/2026 | RESPINGE FISSA CAMERA DI CONSIGLIO",
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 04/03/2026 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "26/11/2026 14:40",
       "ts_eventi": {
         "09/03/2027 | UDIENZA PUBBLICA |  | DA ASSEGNARE MAGISTRATO | Merito | ": "26/11/2026 14:40"
+      },
+      "testi": [
+        {
+          "num": "68/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "15/06/2026",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE",
+          "file": "202600068_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600068_05.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "38/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600038_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600100&nomeFile=202600038_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "S.A.S.T. degli Eredi Sapienza & Pasquin Donatella S.a.s.",
+            "avvocati": [
+              "Alessandra Stella"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Code Beach S.r.l.",
+            "avvocati": [
+              "Francesco Pecile",
+              "Carlo Catarisano"
+            ]
+          }
+        ],
+        "fonte": "Ordinanza cautelare n. 68/2026 del 15/06/2026",
+        "file": "202600068_05.xml"
       }
     },
     "2026_80": {
@@ -196,28 +287,28 @@
         "ALTRE PARTI NON RITUALI |  | "
       ],
       "atti": [
-        "DOCUMENTI | 2026000659 | RICORRENTE PRINCIPALE | 06/02/2026",
-        "MOTIVI AGGIUNTI | 2026001106 | RICORRENTE PRINCIPALE | 13/03/2026",
         "MOTIVI AGGIUNTI | 2026001119 | RICORRENTE PRINCIPALE | 17/03/2026",
         "MOTIVI AGGIUNTI | 2026002406 | RICORRENTE PRINCIPALE | 25/06/2026",
+        "DOCUMENTI | 2026000659 | RICORRENTE PRINCIPALE | 06/02/2026",
+        "MOTIVI AGGIUNTI | 2026001106 | RICORRENTE PRINCIPALE | 13/03/2026",
         "DOCUMENTI | 2026003172 | AMMINISTRAZIONE INTIMATA | 09/09/2026",
-        "DOCUMENTI | 2026000657 | RICORRENTE PRINCIPALE | 06/02/2026",
         "DOCUMENTI | 2026003184 | RICORRENTE PRINCIPALE | 10/09/2026",
         "MEMORIA DI REPLICA | 2026003467 | RICORRENTE PRINCIPALE | 30/09/2026",
+        "DOCUMENTI | 2026000657 | RICORRENTE PRINCIPALE | 06/02/2026",
         "MEMORIA EX ART.73 C.P.A. | 2026003292 | CONTROINTERESSATO | 18/09/2026",
-        "MEMORIA | 2026000865 | AMMINISTRAZIONE INTIMATA | 21/02/2026",
         "MEMORIA DI REPLICA | 2026003456 | AMMINISTRAZIONE INTIMATA | 30/09/2026",
+        "MEMORIA | 2026000865 | AMMINISTRAZIONE INTIMATA | 21/02/2026",
         "MEMORIA | 2026000854 | CONTROINTERESSATO | 21/02/2026",
-        "RICORSO | 2026000656 | RICORRENTE PRINCIPALE | 06/02/2026",
         "CONTRIBUTO UNIFICATO | 2026000747 | RICORRENTE PRINCIPALE | 17/02/2026",
         "CONTRIBUTO UNIFICATO | 2026001760 | RICORRENTE PRINCIPALE | 11/05/2026",
+        "RICORSO | 2026000656 | RICORRENTE PRINCIPALE | 06/02/2026",
         "MEMORIA EX ART.73 C.P.A. | 2026003316 | AMMINISTRAZIONE INTIMATA | 19/09/2026",
         "ATTO DI COSTITUZIONE | 2026000743 | CONTROINTERESSATO | 16/02/2026",
         "MEMORIA DI REPLICA | 2026003465 | CONTROINTERESSATO | 30/09/2026",
         "MEMORIA | 2026000795 | RICORRENTE PRINCIPALE | 19/02/2026",
         "MEMORIA EX ART.73 C.P.A. | 2026003290 | RICORRENTE PRINCIPALE | 18/09/2026",
-        "DOCUMENTI | 2026000853 | CONTROINTERESSATO | 21/02/2026",
         "DOCUMENTI | 2026003183 | CONTROINTERESSATO | 10/09/2026",
+        "DOCUMENTI | 2026000853 | CONTROINTERESSATO | 21/02/2026",
         "ISTANZA DI FISSAZIONE UDIENZA | 2026000071 | RICORRENTE PRINCIPALE | 06/02/2026",
         "ALTRO | 2026001711 | AMMINISTRAZIONE INTIMATA | 07/05/2026",
         "ISTANZA DI ACCESSO AL FASCICOLO TELEMATICO DELLA PARTE NON COSTITUITA | 2026000668 | CONTROINTERESSATO | 08/02/2026",
@@ -230,10 +321,11 @@
         "24/02/2026 | CAMERA DI CONSIGLIO | DISCUSSO | MANUELA SINIGOI | Giudizio Cautelare | 14"
       ],
       "provvedimenti_collegiali": [
+        "SENTENZA | SINIGOI MANUELA | 11/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE RESPINGE SUI MOTIVI AGGIUNTI IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 02/03/2026 | 24/02/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
       "provvedimenti_monocratici": [],
-      "data_rilevazione": "21/10/2026 16:19",
+      "data_rilevazione": "12/12/2026 10:47",
       "ts_eventi": {
         "ALTRO | 2026001711 | AMMINISTRAZIONE INTIMATA | 07/05/2026": "07/05/2026 10:15",
         "ALTRO | 2026001714 | AMMINISTRAZIONE INTIMATA | 07/05/2026": "07/05/2026 12:20",
@@ -253,7 +345,56 @@
         "MEMORIA DI REPLICA | 2026003456 | AMMINISTRAZIONE INTIMATA | 30/09/2026": "30/09/2026 12:13",
         "MEMORIA DI REPLICA | 2026003465 | CONTROINTERESSATO | 30/09/2026": "30/09/2026 12:13",
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 8": "16/10/2026 12:40",
-        "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 8": "21/10/2026 16:19"
+        "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 8": "21/10/2026 16:19",
+        "SENTENZA | SINIGOI MANUELA | 11/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE RESPINGE SUI MOTIVI AGGIUNTI IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "12/12/2026 10:47"
+      },
+      "testi": [
+        {
+          "num": "623/2026",
+          "tipo": "SENTENZA",
+          "data": "11/12/2026",
+          "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE RESPINGE SUI MOTIVI AGGIUNTI IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600623_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600623_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "27/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "02/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600027_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600080&nomeFile=202600027_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Gestione Spiaggia Italia s.n.c. di Reginato Rosita e C.",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Pregi S.r.l.",
+            "avvocati": [
+              "Andrea Cernich",
+              "Giovanni Stellato"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 623/2026 del 11/12/2026",
+        "file": "202600623_01.xml"
       }
     },
     "2026_74": {
@@ -346,6 +487,58 @@
         "07/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 10": "02/10/2026 09:26",
         "07/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 10": "07/10/2026 14:48",
         "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 07/10/2026 | UP | ACCOGLIE DICHIARA INAMMISSIBILE RESPINGE": "09/12/2026 09:39"
+      },
+      "testi": [
+        {
+          "num": "621/2026",
+          "tipo": "SENTENZA",
+          "data": "09/12/2026",
+          "esito": "ACCOGLIE DICHIARA INAMMISSIBILE RESPINGE",
+          "file": "202600621_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600621_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "35/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600035_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600074&nomeFile=202600035_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Albergo Italia S.r.l.",
+            "avvocati": [
+              "Antonio Pavan"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Regione Autonoma Friuli Venezia Giulia",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Bagni di Lignano di Augusto Angelo Marin & C. s.a.s.",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 621/2026 del 09/12/2026",
+        "file": "202600621_01.xml"
       }
     },
     "2026_51": {
@@ -393,7 +586,9 @@
         "SENTENZA | SINIGOI MANUELA | 05/08/2026 | 17/07/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE RESPINGE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 11/02/2026 | 09/02/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO PRESIDENZIALE | MODICA DE MOHAC DI GRISI' CARLO | 26/01/2026 | ACCOGLIE L'ISTANZA DI ABBREVIAZIONE TERMINI"
+      ],
       "data_rilevazione": "12/11/2026 13:23",
       "ts_eventi": {
         "DOCUMENTI | 2026002130 | RICORRENTE PRINCIPALE | 04/06/2026": "04/06/2026 11:31",
@@ -411,6 +606,53 @@
         "17/07/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 3": "17/07/2026 12:46",
         "SENTENZA | SINIGOI MANUELA | 05/08/2026 | 17/07/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE RESPINGE": "05/08/2026 10:45",
         "DICHIARAZIONE DI RINUNCIA AL MANDATO | 2026004012 | RICORRENTE PRINCIPALE | 12/11/2026": "12/11/2026 13:23"
+      },
+      "testi": [
+        {
+          "num": "365/2026",
+          "tipo": "SENTENZA",
+          "data": "05/08/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE RESPINGE",
+          "file": "202600365_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600365_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "16/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "11/02/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600016_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600051&nomeFile=202600016_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Omissis",
+            "avvocati": [
+              "Massimo Carlin",
+              "Paolo Stern"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Fuel S.r.l.",
+            "avvocati": [
+              "Luca De Pauli"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 365/2026 del 05/08/2026",
+        "file": "202600365_01.xml"
       }
     },
     "2025_689": {
@@ -495,6 +737,52 @@
         "ALTRO | 2026002645 | AMMINISTRAZIONE INTIMATA | 13/07/2026": "13/07/2026 16:28",
         "16/07/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 7": "16/07/2026 15:30",
         "SENTENZA | MICELLI CLAUDIA | 05/08/2026 | 16/07/2026 | UP | RESPINGE DICHIARA INAMMISSIBILE": "05/08/2026 10:45"
+      },
+      "testi": [
+        {
+          "num": "361/2026",
+          "tipo": "SENTENZA",
+          "data": "05/08/2026",
+          "esito": "RESPINGE DICHIARA INAMMISSIBILE",
+          "file": "202600361_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600361_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "3/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "14/01/2026",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202600003_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500689&nomeFile=202600003_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Fenice S.r.l.",
+            "avvocati": [
+              "Francesco Mazzoleni"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Giardino S.r.l.",
+            "avvocati": [
+              "Oliviero Comand"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 361/2026 del 05/08/2026",
+        "file": "202600361_01.xml"
       }
     },
     "2025_686": {
@@ -533,7 +821,9 @@
         "SENTENZA | SINIGOI MANUELA | 29/06/2026 | 06/05/2026 | UP | RESPINGE",
         "ORDINANZA CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 14/01/2026 | 13/01/2026 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 22/12/2025 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "29/06/2026 12:34",
       "ts_eventi": {
         "DOCUMENTI | 2026001299 | AMMINISTRAZIONE INTIMATA | 26/03/2026": "26/03/2026 12:31",
@@ -544,6 +834,52 @@
         "06/05/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 1": "30/04/2026 10:28",
         "06/05/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 1": "06/05/2026 12:17",
         "SENTENZA | SINIGOI MANUELA | 29/06/2026 | 06/05/2026 | UP | RESPINGE": "29/06/2026 12:34"
+      },
+      "testi": [
+        {
+          "num": "321/2026",
+          "tipo": "SENTENZA",
+          "data": "29/06/2026",
+          "esito": "RESPINGE",
+          "file": "202600321_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600321_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "2/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "14/01/2026",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202600002_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500686&nomeFile=202600002_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "signor Giancarlo Gigante titolare dell’omonima ditta individuale",
+            "avvocati": [
+              "Massimo Carlin",
+              "Alessia Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Di Notte S.r.l.",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 321/2026 del 29/06/2026",
+        "file": "202600321_01.xml"
       }
     },
     "2025_479": {
@@ -666,6 +1002,71 @@
         "18/11/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 7": "12/11/2026 13:23",
         "ALTRO | 2026004076 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 7": "18/11/2026 18:57"
+      },
+      "testi": [
+        {
+          "num": "81/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "21/07/2026",
+          "esito": "RESPINGE",
+          "file": "202600081_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500479&nomeFile=202600081_05.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "25/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "02/03/2026",
+          "esito": "RESPINGE",
+          "file": "202600025_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500479&nomeFile=202600025_05.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "101/2025",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "29/10/2025",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202500101_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500479&nomeFile=202500101_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Tiliaventum A.S.D. - Associazione Sportiva Dilettantistica",
+            "avvocati": [
+              "Francesco Ciliberti"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Regione Autonoma Friuli Venezia Giulia",
+            "avvocati": [
+              "Daniela Iuri",
+              "Beatrice Croppo"
+            ]
+          },
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "PromoTurismoFVG",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Ge.Tur - Gestioni Turistiche Assistenziali Scarl",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Ordinanza cautelare n. 81/2026 del 21/07/2026",
+        "file": "202600081_05.xml"
       }
     },
     "2026_120": {
@@ -716,6 +1117,52 @@
         "ALTRO | 2026004098 | RICORRENTE PRINCIPALE | 17/11/2026": "17/11/2026 20:17",
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 4": "18/11/2026 18:57",
         "SENTENZA | SINIGOI MANUELA | 19/11/2026 | 18/11/2026 | UP | DICHIARA ESTINTO": "19/11/2026 15:40"
+      },
+      "testi": [
+        {
+          "num": "573/2026",
+          "tipo": "SENTENZA",
+          "data": "19/11/2026",
+          "esito": "DICHIARA ESTINTO",
+          "file": "202600573_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600573_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "36/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600036_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600120&nomeFile=202600036_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Matajur 3000 S.r.l.",
+            "avvocati": [
+              "Petra Giacomini"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Pietro Ceiner S.n.c.",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 573/2026 del 19/11/2026",
+        "file": "202600573_01.xml"
       }
     },
     "2026_121": {
@@ -770,6 +1217,59 @@
         "ALTRO | 2026004099 | RICORRENTE PRINCIPALE | 17/11/2026": "17/11/2026 20:17",
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 3": "18/11/2026 18:57",
         "SENTENZA | BUSICO DANIELE | 23/11/2026 | 18/11/2026 | UP | DICHIARA ESTINTO": "23/11/2026 23:32"
+      },
+      "testi": [
+        {
+          "num": "577/2026",
+          "tipo": "SENTENZA",
+          "data": "23/11/2026",
+          "esito": "DICHIARA ESTINTO",
+          "file": "202600577_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600577_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "37/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600037_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600037_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Matajur 3000 s.r.l.",
+            "avvocati": [
+              "Petra Giacomini"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "della Fast Eat Italy s.r.l.",
+            "avvocati": [
+              "Mattia Matarazzo"
+            ]
+          },
+          {
+            "nome": "e con l'intervento di ad opponendum: della Meotto Giuseppe s.r.l.",
+            "avvocati": [
+              "Massimo Carlin",
+              "Alessia Carlin"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 577/2026 del 23/11/2026",
+        "file": "202600577_01.xml"
       }
     },
     "2026_123": {
@@ -824,6 +1324,45 @@
         "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 1": "18/11/2026 18:57",
         "DOCUMENTI | 2026004112 | RICORRENTE PRINCIPALE | 19/11/2026": "19/11/2026 15:40",
         "SENTENZA | MICELLI CLAUDIA | 01/12/2026 | 18/11/2026 | UP | DICHIARA INAMMISSIBILE": "01/12/2026 09:54"
+      },
+      "testi": [
+        {
+          "num": "612/2026",
+          "tipo": "SENTENZA",
+          "data": "01/12/2026",
+          "esito": "DICHIARA INAMMISSIBILE",
+          "file": "202600612_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600123&nomeFile=202600612_01.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Condominio Marinella in Pers. Amministratore Geom. F. Ambrosio",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Pregi S.r.l.",
+            "avvocati": [
+              "Giovanni Stellato",
+              "Andrea Cernich"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 612/2026 del 01/12/2026",
+        "file": "202600612_01.xml"
       }
     },
     "2026_126": {
@@ -880,7 +1419,9 @@
         "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 10/04/2026 | 09/04/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 17/03/2026 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "09/12/2026 09:34",
       "ts_eventi": {
         "ATTO DI COSTITUZIONE | 2026001245 | AMMINISTRAZIONE INTIMATA | 21/03/2026": "21/03/2026 14:50",
@@ -917,6 +1458,65 @@
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 10": "16/10/2026 12:41",
         "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 10": "21/10/2026 16:19",
         "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 21/10/2026 | UP | IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "09/12/2026 09:34"
+      },
+      "testi": [
+        {
+          "num": "619/2026",
+          "tipo": "SENTENZA",
+          "data": "09/12/2026",
+          "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600619_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600619_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "46/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "10/04/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600046_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600046_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Ditta Individuale Gigante Giancarlo",
+            "avvocati": [
+              "Massimo Carlin",
+              "Alessia Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Jesolo Beach Service S.r.l.",
+            "avvocati": [
+              "prof. Fabio Balducci",
+              "Romano Maurizio Miculan"
+            ]
+          },
+          {
+            "nome": "Aura S.r.l.",
+            "avvocati": [
+              "Luca Fanotto"
+            ]
+          },
+          {
+            "nome": "Weiss S.r.l. e Serenissima Ristorazione S.p.A.",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 619/2026 del 09/12/2026",
+        "file": "202600619_01.xml"
       }
     },
     "2024_406": {
@@ -955,6 +1555,50 @@
       "data_rilevazione": "04/04/2026 22:47",
       "ts_eventi": {
         "SENTENZA BREVE | MICELLI CLAUDIA | 28/01/2025 | 18/12/2024 | CC | DICHIARA INAMMISSIBILE": "04/04/2026 22:47"
+      },
+      "testi": [
+        {
+          "num": "50/2025",
+          "tipo": "SENTENZA BREVE",
+          "data": "28/01/2025",
+          "esito": "DICHIARA INAMMISSIBILE",
+          "file": "202500050_20.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202400406&nomeFile=202500050_20.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Albergo Italia S.r.l.",
+            "avvocati": [
+              "Antonio Pavan"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Città di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Ente di Decentramento Regionale di Udine",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Bagni di Lignano di Augusto Angelo Marin & C. S.a.s",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "fonte": "Sentenza breve n. 50/2025 del 28/01/2025",
+        "file": "202500050_20.xml"
       }
     },
     "2025_257": {
@@ -1002,11 +1646,112 @@
         "SENTENZA | SINIGOI MANUELA | 20/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 03/06/2025 | RESPINGE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "12/08/2026 15:42",
       "ts_eventi": {
         "SENTENZA | SINIGOI MANUELA | 20/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "12/08/2026 15:42",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA": "12/08/2026 15:42"
+      },
+      "testi": [
+        {
+          "num": "65/2026",
+          "tipo": "SENTENZA",
+          "data": "20/02/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600065_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202600065_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "69/2025",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "13/09/2025",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202500069_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202500069_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Meotto Giuseppe S.r.l.",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n. 446 del 27.5.2025 a firma del “Responsabile",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
+            "avvocati": []
+          },
+          {
+            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti tutti gli atti della causa",
+            "avvocati": []
+          },
+          {
+            "nome": "Relatore nell'udienza pubblica del giorno 9 febbraio 2026 la dott.ssa Manuela Sinigoi e uditi per la società ricorrente l’avv. Massimo Carlin e per il Comune in",
+            "avvocati": []
+          },
+          {
+            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO 1. Con ricorso introduttivo notificato e depositato il 29 maggio 2025 e successivo ricor",
+            "avvocati": []
+          },
+          {
+            "nome": "- il provvedimento gravato è stato adottato in violazione o elusione del giudicato formatosi sulla sentenza del Consiglio di Stato n. 2907 del 4 aprile 2025",
+            "avvocati": []
+          },
+          {
+            "nome": "- due operatori economici su tre di quelli che hanno chiesto il differimento del termine di presentazione delle offerte non hanno titolo a partecipare personalm",
+            "avvocati": []
+          },
+          {
+            "nome": "ii) è stata aggiudicata la concessione demaniale marittima con finalità turistico-ricreativa alla prima graduata, Fast Eat Italy s.r.l.. 4. L’affare è stato, qu",
+            "avvocati": []
+          },
+          {
+            "nome": "- il Comune – che ha, preliminarmente, rilevato l’improcedibilità del ricorso per la mancata evocazione in giudizio dei controinteressati e la mancata impugnazi",
+            "avvocati": []
+          },
+          {
+            "nome": "id., 20 maggio 2020, n. 3200",
+            "avvocati": []
+          },
+          {
+            "nome": "TAR Lazio, Roma, Sez. IV Ter, 8 ottobre 2025, n. 17242). Ne consegue che “il concorrente, il quale abbia impugnato gli atti della procedura di gara precedenti l",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 28 luglio 2015, n. 3708",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 4 giugno 2015, n. 2759, V, 9 marzo 2015, n. 1185",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 17 maggio 2012, n. 2826) a pena di improcedibilità per sopravvenuta carenza di interesse. Ciò in ragione del carattere inoppugnabile del provvedimento finale",
+            "avvocati": []
+          }
+        ],
+        "controinteressati": [],
+        "fonte": "Sentenza n. 65/2026 del 20/02/2026",
+        "file": "202600065_01.xml"
       }
     },
     "2025_267": {
@@ -1059,7 +1804,9 @@
         "SENTENZA | SINIGOI MANUELA | 23/10/2026 | 21/10/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 03/06/2025 | RESPINGE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "23/10/2026 11:23",
       "ts_eventi": {
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA": "15/04/2026 23:25",
@@ -1073,6 +1820,69 @@
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 11": "16/10/2026 12:40",
         "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 11": "21/10/2026 16:19",
         "SENTENZA | SINIGOI MANUELA | 23/10/2026 | 21/10/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "23/10/2026 11:23"
+      },
+      "testi": [
+        {
+          "num": "541/2026",
+          "tipo": "SENTENZA",
+          "data": "23/10/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600541_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202600541_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "70/2025",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "13/09/2025",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202500070_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202500070_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Pietro Ceiner - Società in nome collettivo di Pietro Ceiner e C.",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n° 446 del 27.5.2025 a firma del “Responsabile",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
+            "avvocati": []
+          },
+          {
+            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti tutti gli atti della causa",
+            "avvocati": []
+          },
+          {
+            "nome": "Relatore nell'udienza pubblica del giorno 21 ottobre 2026 la dott.ssa Manuela Sinigoi e uditi la società ricorrente l’avv. Massimo Carlin e per il Comune intima",
+            "avvocati": []
+          },
+          {
+            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO Con atto in data 9 ottobre 2026, la società Pietro Ceiner S.n.c. di Pietro Ceiner & C. –",
+            "avvocati": []
+          }
+        ],
+        "controinteressati": [],
+        "fonte": "Sentenza n. 541/2026 del 23/10/2026",
+        "file": "202600541_01.xml"
       }
     },
     "2025_268": {
@@ -1114,11 +1924,52 @@
         "SENTENZA | SINIGOI MANUELA | 14/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 03/06/2025 | RESPINGE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "23/06/2026 09:59",
       "ts_eventi": {
         "SENTENZA | SINIGOI MANUELA | 14/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "21/04/2026 23:56",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA": "21/04/2026 23:56"
+      },
+      "testi": [
+        {
+          "num": "51/2026",
+          "tipo": "SENTENZA",
+          "data": "14/02/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600051_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202600051_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "71/2025",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "13/09/2025",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202500071_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202500071_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Doggy Beach S.r.l.",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [],
+        "fonte": "Sentenza n. 51/2026 del 14/02/2026",
+        "file": "202600051_01.xml"
       }
     },
     "2025_270": {
@@ -1164,11 +2015,108 @@
         "SENTENZA | SINIGOI MANUELA | 20/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
-      "provvedimenti_monocratici": [],
+      "provvedimenti_monocratici": [
+        "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 03/06/2025 | RESPINGE FISSA CAMERA DI CONSIGLIO"
+      ],
       "data_rilevazione": "21/07/2026 21:07",
       "ts_eventi": {
         "SENTENZA | SINIGOI MANUELA | 20/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "21/07/2026 21:07",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 13/09/2025 | 10/09/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA": "21/07/2026 21:07"
+      },
+      "testi": [
+        {
+          "num": "62/2026",
+          "tipo": "SENTENZA",
+          "data": "20/02/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600062_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500270&nomeFile=202600062_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "72/2025",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "13/09/2025",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202500072_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500270&nomeFile=202500072_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "signor Giancarlo Gigante titolare dell’omonima ditta individuale",
+            "avvocati": [
+              "Massimo Carlin"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n. 446 del 27.5.2025 a firma del “Responsabile",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
+            "avvocati": []
+          },
+          {
+            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
+            "avvocati": []
+          },
+          {
+            "nome": "Visti tutti gli atti della causa",
+            "avvocati": []
+          },
+          {
+            "nome": "Relatore nell'udienza pubblica del giorno 9 febbraio 2026 la dott.ssa Manuela Sinigoi e uditi per la parte ricorrente l’avv. Massimo Carlin e per il Comune inti",
+            "avvocati": []
+          },
+          {
+            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO 1. Con ricorso introduttivo notificato e depositato il 30 maggio 2025 e successivo ricor",
+            "avvocati": []
+          },
+          {
+            "nome": "- il provvedimento gravato è stato adottato in violazione o elusione del giudicato formatosi sulla sentenza del Consiglio di Stato n. 2907 del 4 aprile 2025",
+            "avvocati": []
+          },
+          {
+            "nome": "- due operatori economici su tre di quelli che hanno chiesto il differimento del termine di presentazione delle offerte non hanno titolo a partecipare personalm",
+            "avvocati": []
+          },
+          {
+            "nome": "- il Comune – che ha, preliminarmente, rilevato l’improcedibilità del ricorso per la mancata evocazione in giudizio dei controinteressati, la mancata impugnazio",
+            "avvocati": []
+          },
+          {
+            "nome": "id., 20 maggio 2020, n. 3200",
+            "avvocati": []
+          },
+          {
+            "nome": "TAR Lazio, Roma, Sez. IV Ter, 8 ottobre 2025, n. 17242). Ne consegue che “il concorrente, il quale abbia impugnato gli atti della procedura di gara precedenti l",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 28 luglio 2015, n. 3708",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 4 giugno 2015, n. 2759, V, 9 marzo 2015, n. 1185",
+            "avvocati": []
+          },
+          {
+            "nome": "V, 17 maggio 2012, n. 2826) a pena di improcedibilità per sopravvenuta carenza di interesse. Ciò in ragione del carattere inoppugnabile del provvedimento finale",
+            "avvocati": []
+          }
+        ],
+        "controinteressati": [],
+        "fonte": "Sentenza n. 62/2026 del 20/02/2026",
+        "file": "202600062_01.xml"
       }
     },
     "2025_399": {
@@ -1215,6 +2163,44 @@
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 7": "16/10/2026 12:40",
         "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 7": "21/10/2026 16:19",
         "SENTENZA | SINIGOI MANUELA | 23/10/2026 | 21/10/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "23/10/2026 11:23"
+      },
+      "testi": [
+        {
+          "num": "542/2026",
+          "tipo": "SENTENZA",
+          "data": "23/10/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600542_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500399&nomeFile=202600542_01.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Battiston Md S.r.l.",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Frontemare di Casarin Lorenzo & C. Sas",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 542/2026 del 23/10/2026",
+        "file": "202600542_01.xml"
       }
     },
     "2025_403": {
@@ -1248,7 +2234,45 @@
       "provvedimenti_collegiali": [
         "SENTENZA | SINIGOI MANUELA | 14/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE"
       ],
-      "provvedimenti_monocratici": []
+      "provvedimenti_monocratici": [],
+      "testi": [
+        {
+          "num": "54/2026",
+          "tipo": "SENTENZA",
+          "data": "14/02/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600054_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500403&nomeFile=202600054_01.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Giardino di Paschetto Guerrino, Neri Roberto & C. s.a.s.",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Frontemare di Casarin Lorenzo & C. s.a.s",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 54/2026 del 14/02/2026",
+        "file": "202600054_01.xml"
+      }
     },
     "2025_404": {
       "nrg": "2025000404",
@@ -1303,6 +2327,45 @@
         "ALTRO | 2026002642 | AMMINISTRAZIONE INTIMATA | 13/07/2026": "13/07/2026 16:28",
         "16/07/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 6": "16/07/2026 15:30",
         "SENTENZA | MICELLI CLAUDIA | 05/08/2026 | 16/07/2026 | UP | DICHIARA INAMMISSIBILE": "05/08/2026 10:45"
+      },
+      "testi": [
+        {
+          "num": "357/2026",
+          "tipo": "SENTENZA",
+          "data": "05/08/2026",
+          "esito": "DICHIARA INAMMISSIBILE",
+          "file": "202600357_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500404&nomeFile=202600357_01.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Giardino S.r.l.",
+            "avvocati": [
+              "Oliviero Comand",
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Fronte Mare s.a.s.",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 357/2026 del 05/08/2026",
+        "file": "202600357_01.xml"
       }
     },
     "2025_405": {
@@ -1341,6 +2404,44 @@
       "data_rilevazione": "28/03/2026 23:13",
       "ts_eventi": {
         "SENTENZA | SINIGOI MANUELA | 14/02/2026 | 09/02/2026 | UP | IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "28/03/2026 23:13"
+      },
+      "testi": [
+        {
+          "num": "53/2026",
+          "tipo": "SENTENZA",
+          "data": "14/02/2026",
+          "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600053_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500405&nomeFile=202600053_01.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Gestione Spiaggia Italia s.n.c. di Reginato Rosita e C.",
+            "avvocati": [
+              "Simonetta Rottin",
+              "Nausicaa De Nicolo"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Fronte Mare s.n.c.",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "fonte": "Sentenza n. 53/2026 del 14/02/2026",
+        "file": "202600053_01.xml"
       }
     },
     "2026_125": {
@@ -1438,6 +2539,65 @@
         "21/10/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 9": "16/10/2026 12:41",
         "21/10/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 9": "21/10/2026 16:19",
         "SENTENZA | SINIGOI MANUELA | 09/12/2026 | 21/10/2026 | UP | RESPINGE DICHIARA INAMMISSIBILE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE": "09/12/2026 09:37"
+      },
+      "testi": [
+        {
+          "num": "620/2026",
+          "tipo": "SENTENZA",
+          "data": "09/12/2026",
+          "esito": "RESPINGE DICHIARA INAMMISSIBILE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
+          "file": "202600620_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600620_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "40/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "27/03/2026",
+          "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
+          "file": "202600040_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600040_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "Aura S.r.l.",
+            "avvocati": [
+              "Luca Fanotto"
+            ]
+          }
+        ],
+        "resistenti": [
+          {
+            "nome": "Comune di Lignano Sabbiadoro",
+            "avvocati": [
+              "Alessandro Tudor"
+            ]
+          },
+          {
+            "nome": "Regione Autonoma Friuli Venezia Giulia",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Jesolo Beach Service S.a.s. di Terzariol Roberto e C.",
+            "avvocati": [
+              "Maurizio Miculan",
+              "Fabio Balducci Romano"
+            ]
+          },
+          {
+            "nome": "e con l'intervento di ad adiuvandum: Ditta Individuale Gigante Giancarlo",
+            "avvocati": [
+              "Massimo Carlin",
+              "Alessia Carlin"
+            ]
+          }
+        ],
+        "fonte": "Sentenza n. 620/2026 del 09/12/2026",
+        "file": "202600620_01.xml"
       }
     },
     "2026_257": {
@@ -1502,6 +2662,116 @@
         "23/09/2026 | UDIENZA PUBBLICA | DISCUSSO | CLAUDIA MICELLI | Merito | 2": "23/09/2026 15:24",
         "SENTENZA | MICELLI CLAUDIA | 16/10/2026 | 23/09/2026 | UP | CONVERSIONE DEL RITO DICHIARA INAMMISSIBILE DICHIARA DIFETTO DI GIURISDIZIONE": "16/10/2026 16:32",
         "CONTRIBUTO UNIFICATO | 2026004004 | RICORRENTE PRINCIPALE | 11/11/2026": "11/11/2026 18:07"
+      },
+      "testi": [
+        {
+          "num": "518/2026",
+          "tipo": "SENTENZA",
+          "data": "16/10/2026",
+          "esito": "CONVERSIONE DEL RITO DICHIARA INAMMISSIBILE DICHIARA DIFETTO DI GIURISDIZIONE",
+          "file": "202600518_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600518_01.xml&subDir=Provvedimenti"
+        },
+        {
+          "num": "89/2026",
+          "tipo": "ORDINANZA CAUTELARE",
+          "data": "21/07/2026",
+          "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
+          "file": "202600089_05.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600089_05.xml&subDir=Provvedimenti"
+        }
+      ],
+      "parti_avvocati": {
+        "ricorrenti": [
+          {
+            "nome": "ricorrente, fissando per la trattazione di merito del ricorso l’udienza pubblica del 23.9.2026. 8. Con atto di motivi aggiunti notificato il 10.8.2026 e deposit",
+            "avvocati": []
+          },
+          {
+            "nome": "violazione della lex specialis",
+            "avvocati": []
+          },
+          {
+            "nome": "carenza genetica del presupposto autorizzatorio",
+            "avvocati": []
+          },
+          {
+            "nome": "nullità o, comunque, inesistenza funzionale dell’autorizzazione sopravvenuta",
+            "avvocati": []
+          },
+          {
+            "nome": "insanabile illegittimità derivata degli atti di gara. Illegittimità derivata e caducazione degli atti di gara per mancanza originaria del titolo abilitativo”, d",
+            "avvocati": []
+          },
+          {
+            "nome": "- l’inammissibilità per mancata corretta integrazione del contraddittorio nei confronti del Comune di Lignano Sabbiadoro, al quale sarebbe stato notificato l’at",
+            "avvocati": []
+          },
+          {
+            "nome": "- l’inammissibilità per genericità dei motivi",
+            "avvocati": []
+          },
+          {
+            "nome": "- l’inammissibilità per difetto di interesse, in quanto l’eventuale accoglimento delle censure proposte avverso l’autorizzazione comunale non sarebbe idoneo a p",
+            "avvocati": []
+          },
+          {
+            "nome": "Tar Umbria sez I, 29.4.2024, n. 397",
+            "avvocati": []
+          },
+          {
+            "nome": "Tar Sicilia sez II, 22.5.2023 n. 1696). 19. Va preliminarmente chiarito che nella presente sede si controverte di una sub concessione di beni demaniali, come si",
+            "avvocati": []
+          },
+          {
+            "nome": "ii) “previa autorizzazione dell’autorità competente, può essere altresì affidata ad altri soggetti la gestione di attività secondarie nell’ambito della concessi",
+            "avvocati": []
+          },
+          {
+            "nome": "SSUU 15.4.2005 n. 7800",
+            "avvocati": []
+          },
+          {
+            "nome": "SSUU 16288/2024",
+            "avvocati": []
+          },
+          {
+            "nome": "Ad Plen 1.8.2011 n. 16). 19.7 La concessionaria, inoltre, non è qualificabile come organismo di diritto pubblico, soggetto come tale all’obbligo di esperire una",
+            "avvocati": []
+          },
+          {
+            "nome": "id 19170/2017). L’art. 7 c.p.a. ha in proposito perimetrato la giurisdizione amministrativa, delimitandola alle “controversie nelle quali si faccia questione di",
+            "avvocati": []
+          },
+          {
+            "nome": "maggiore onerosità economica del rito",
+            "avvocati": []
+          },
+          {
+            "nome": "corsia preferenziale per l’ottenimento di una celere decisione, con inevitabile rallentamento dei processi ordinari",
+            "avvocati": []
+          },
+          {
+            "nome": "dal carattere eccezionale del rito abbreviato, deriva come conseguenza immediata e diretta che le ipotesi in cui esso si applica sono tassative e di stretta int",
+            "avvocati": []
+          },
+          {
+            "nome": "Tar Abruzzo, Pescara, 14.1.2010, n. 17). 24.2 I motivi aggiunti si fondano sulla censura secondo cui l’autorizzazione del Comune di Lignano Sabbiadoro avrebbe d",
+            "avvocati": []
+          },
+          {
+            "nome": "- i primi e i secondi motivi aggiunti devono essere dichiarati inammissibili ex art. 35 comma 1 lett. b) c.p.a. per carenza di interesse ad agire. 26. Sussiston",
+            "avvocati": []
+          },
+          {
+            "nome": "- dichiara i motivi aggiunti inammissibili per difetto di interesse ad agire. Compensa integralmente le spese di lite. Ordina che la presente sentenza sia esegu",
+            "avvocati": []
+          }
+        ],
+        "resistenti": [],
+        "controinteressati": [],
+        "fonte": "Sentenza n. 518/2026 del 16/10/2026",
+        "file": "202600518_01.xml"
       }
     },
     "2026_479": {
@@ -1530,8 +2800,10 @@
       "data_rilevazione": "23/11/2026 12:02",
       "ts_eventi": {
         "ATTO DI COSTITUZIONE | 2026004146 | CONTROINTERESSATO | 23/11/2026": "23/11/2026 12:02"
-      }
+      },
+      "testi": []
     }
   },
-  "_salvato": "2026-12-09T08:39:07Z"
+  "_salvato": "2026-12-12T09:47:58Z",
+  "versione_lettura": 2
 }
