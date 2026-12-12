@@ -191,6 +191,19 @@ def giro_provvedimenti_tar(stato, monitorati):
 # ------------------------------------------------------------
 # 2. Ricorsi monitorati (TAR e CdS) + arricchimento dai provvedimenti
 # ------------------------------------------------------------
+def retrodata_udienze(voce):
+    """Un'udienza che ha gia' un esito si e' svolta alla sua data: se e' stata rilevata
+    dopo (es. monitoraggio fermo), il momento dell'evento diventa la data dell'udienza."""
+    ts = voce.get("ts_eventi") or {}
+    for riga in voce.get("discussioni", []):
+        campi = [c.strip() for c in riga.split("|")]
+        if riga not in ts or len(campi) < 3 or not campi[2]:
+            continue
+        udienza, rilevata = data_ordinabile(campi[0]), data_ordinabile(ts[riga].split(" ")[0])
+        if udienza != datetime.min and rilevata > udienza:
+            ts[riga] = campi[0] + " 23:59"
+
+
 def confronta(vecchio, nuovo):
     diff = []
     for sez in SEZIONI:
@@ -412,6 +425,7 @@ def controlla_ricorso(sede, anno, numero, stato):
             print("[INFO] %s %s/%s: nessuna variazione" % (sede, numero, anno))
     # Testi arrivati ora per provvedimenti notificati in un giro precedente
     avvisa_testi_arrivati(sede, anno, numero, [t for t in appena_copiati if t.get("avvisa")])
+    retrodata_udienze(voce)
     voce["testi"] = testi
     aggiorna_parti(sede, anno, numero, voce, testi)
     monitorati[chiave] = voce
