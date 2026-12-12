@@ -1564,7 +1564,8 @@
           "data": "28/01/2025",
           "esito": "DICHIARA INAMMISSIBILE",
           "file": "202500050_20.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202400406&nomeFile=202500050_20.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202400406&nomeFile=202500050_20.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202400406_202500050_20.html"
         }
       ],
       "parti_avvocati": {
@@ -1662,7 +1663,8 @@
           "data": "20/02/2026",
           "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600065_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202600065_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202600065_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500257_202600065_01.html"
         },
         {
           "num": "69/2025",
@@ -1670,7 +1672,8 @@
           "data": "13/09/2025",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202500069_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202500069_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500257&nomeFile=202500069_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500257_202500069_05.html"
         }
       ],
       "parti_avvocati": {
@@ -1829,7 +1832,8 @@
           "data": "23/10/2026",
           "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600541_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202600541_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202600541_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500267_202600541_01.html"
         },
         {
           "num": "70/2025",
@@ -1837,7 +1841,8 @@
           "data": "13/09/2025",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202500070_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202500070_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500267&nomeFile=202500070_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500267_202500070_05.html"
         }
       ],
       "parti_avvocati": {
@@ -1940,7 +1945,8 @@
           "data": "14/02/2026",
           "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600051_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202600051_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202600051_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500268_202600051_01.html"
         },
         {
           "num": "71/2025",
@@ -1948,7 +1954,8 @@
           "data": "13/09/2025",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202500071_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202500071_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500268&nomeFile=202500071_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500268_202500071_05.html"
         }
       ],
       "parti_avvocati": {
@@ -2031,7 +2038,8 @@
           "data": "20/02/2026",
           "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600062_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500270&nomeFile=202600062_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500270&nomeFile=202600062_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202500270_202600062_01.html"
         },
         {
           "num": "72/2025",
@@ -2805,8 +2813,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "12/12/2026 10:50",
-  "ultimo_controllo": "12/12/2026 10:50",
+  "ultimo_aggiornamento": "12/12/2026 10:53",
+  "ultimo_controllo": "12/12/2026 10:53",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
