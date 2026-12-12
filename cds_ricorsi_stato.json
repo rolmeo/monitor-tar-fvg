@@ -77,6 +77,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza breve n. 2907/2025 del 04/04/2025",
         "file": "202502907_23.xml"
       }
@@ -154,6 +155,7 @@
           }
         ],
         "controinteressati": [],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 969/2026 del 18/03/2026",
         "file": "202600969_15.docx"
       }
@@ -239,6 +241,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 1389/2026 del 16/04/2026",
         "file": "202601389_15.docx"
       }
@@ -329,12 +332,13 @@
             "non_costituito": true
           },
           {
-            "nome": "Fast Eat Italy S.r.l. in persona del suo legale rappresentante pro tempore",
+            "nome": "Fast Eat Italy S.r.l.",
             "avvocati": [
               "Mattia Matarazzo"
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 1460/2026 del 22/04/2026",
         "file": "202601460_15.docx"
       }
@@ -411,6 +415,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 1805/2026 del 14/05/2026",
         "file": "202601805_15.docx"
       }
@@ -485,7 +490,7 @@
             ]
           },
           {
-            "nome": "Jesolo Beach Service S.r.l. in persona del suo legale rappresentante pro tempore",
+            "nome": "Jesolo Beach Service S.r.l.",
             "avvocati": [
               "Maurizio Miculan",
               "Fabio Balducci Romano"
@@ -494,11 +499,12 @@
         ],
         "controinteressati": [
           {
-            "nome": "Jesolo Beach Service S.a.s., Aura S.r.l., Weiss S.r.l., Serenissima Ristorazione S.p.A.",
+            "nome": "Jesolo Beach Service S.a.s.",
             "avvocati": [],
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 2495/2026 del 25/06/2026",
         "file": "202602495_15.docx"
       }
@@ -590,40 +596,9 @@
             "nome": "Di Notte S.r.l.",
             "avvocati": [],
             "non_costituito": true
-          },
-          {
-            "nome": "Visto l’art. 98 cod. proc. amm",
-            "avvocati": []
-          },
-          {
-            "nome": "Visto l’atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti tutti gli atti della causa",
-            "avvocati": []
-          },
-          {
-            "nome": "Vista la domanda di sospensione dell’efficacia della sentenza del Tribunale amministrativo regionale di reiezione del ricorso di primo grado, presentata in via ",
-            "avvocati": []
-          },
-          {
-            "nome": "Relatore nella camera di consiglio del giorno 28 luglio 2026 il Pres. Claudio Contessa e uditi per le parti gli avvocati Massimo Carlin e Alessandro Tudor Consi",
-            "avvocati": []
-          },
-          {
-            "nome": "Considerato che l’appellante non ha allegato un pregiudizio di carattere davvero irreparabile, limitandosi a riferire che, in caso di mancata sospensione della ",
-            "avvocati": []
-          },
-          {
-            "nome": "Al riguardo il Collegio osserva che il pregiudizio appena richiamato non sembra presentare il carattere dell’irreparabilità, afferendo oltretutto ad interessi d",
-            "avvocati": []
-          },
-          {
-            "nome": "Considerato che, per le ragioni esposte, l’istanza cautelare non può trovare accoglimento ma che sussistono nondimeno giusti motivi per disporre l’integrale com",
-            "avvocati": []
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 3153/2026 del 31/07/2026",
         "file": "202603153_15.docx"
       }
@@ -718,11 +693,12 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 4005/2026 del 24/09/2026",
         "file": "202604005_15.docx"
       }
     }
   },
-  "_salvato": "2026-12-12T10:42:33Z",
+  "_salvato": "2026-12-12T11:02:44Z",
   "versione_lettura": 2
 }
