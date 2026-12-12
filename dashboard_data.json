@@ -2845,8 +2845,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "12/12/2026 10:59",
-  "ultimo_controllo": "12/12/2026 10:59",
+  "ultimo_aggiornamento": "12/12/2026 11:01",
+  "ultimo_controllo": "12/12/2026 11:01",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -2891,7 +2891,8 @@
           "data": "04/04/2025",
           "esito": "ACCOGLIE",
           "file": "202502907_23.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501750&nomeFile=202502907_23.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202501750&nomeFile=202502907_23.xml&subDir=Provvedimenti",
+          "copia": "testi/CdS_202501750_202502907_23.html"
         }
       ],
       "parti_avvocati": {
@@ -2972,7 +2973,8 @@
           "data": "18/03/2026",
           "esito": "RESPINGE",
           "file": "202600969_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202601897&nomeFile=202600969_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202601897&nomeFile=202600969_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202601897_202600969_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3056,7 +3058,8 @@
           "data": "16/04/2026",
           "esito": "RESPINGE",
           "file": "202601389_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602039&nomeFile=202601389_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602039&nomeFile=202601389_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202602039_202601389_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3146,7 +3149,8 @@
           "data": "22/04/2026",
           "esito": "RESPINGE",
           "file": "202601460_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602696&nomeFile=202601460_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202602696&nomeFile=202601460_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202602696_202601460_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3225,7 +3229,8 @@
           "data": "14/05/2026",
           "esito": "RESPINGE",
           "file": "202601805_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603098&nomeFile=202601805_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202603098&nomeFile=202601805_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202603098_202601805_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3307,7 +3312,8 @@
           "data": "25/06/2026",
           "esito": "RESPINGE",
           "file": "202602495_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202604334&nomeFile=202602495_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202604334&nomeFile=202602495_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202604334_202602495_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3406,7 +3412,8 @@
           "data": "31/07/2026",
           "esito": "RESPINGE",
           "file": "202603153_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202605945&nomeFile=202603153_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202605945&nomeFile=202603153_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202605945_202603153_15.html"
         }
       ],
       "parti_avvocati": {
@@ -3519,7 +3526,8 @@
           "data": "24/09/2026",
           "esito": "ACCOGLIE RINVIA AL TAR PER LA FISSAZIONE",
           "file": "202604005_15.docx",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202607225&nomeFile=202604005_15.docx&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=cds&nrg=202607225&nomeFile=202604005_15.docx&subDir=Provvedimenti",
+          "copia": "testi/CdS_202607225_202604005_15.html"
         }
       ],
       "parti_avvocati": {
