@@ -124,12 +124,13 @@
         ],
         "controinteressati": [
           {
-            "nome": "della Fast Eat Italy s.r.l.",
+            "nome": "Fast Eat Italy s.r.l.",
             "avvocati": [
               "Mattia Matarazzo"
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 39/2026 del 27/03/2026",
         "file": "202600039_05.xml"
       }
@@ -249,6 +250,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 68/2026 del 15/06/2026",
         "file": "202600068_05.xml"
       }
@@ -398,6 +400,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 623/2026 del 11/12/2026",
         "file": "202600623_01.xml"
       }
@@ -544,6 +547,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 621/2026 del 09/12/2026",
         "file": "202600621_01.xml"
       }
@@ -660,6 +664,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 365/2026 del 05/08/2026",
         "file": "202600365_01.xml"
       }
@@ -792,6 +797,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 361/2026 del 05/08/2026",
         "file": "202600361_01.xml"
       }
@@ -869,7 +875,7 @@
       "parti_avvocati": {
         "ricorrenti": [
           {
-            "nome": "signor Giancarlo Gigante titolare dell’omonima ditta individuale",
+            "nome": "Giancarlo Gigante",
             "avvocati": [
               "Massimo Carlin",
               "Alessia Carlin"
@@ -891,6 +897,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 321/2026 del 29/06/2026",
         "file": "202600321_01.xml"
       }
@@ -1081,6 +1088,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Ordinanza cautelare n. 81/2026 del 21/07/2026",
         "file": "202600081_05.xml"
       }
@@ -1179,6 +1187,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 573/2026 del 19/11/2026",
         "file": "202600573_01.xml"
       }
@@ -1275,19 +1284,23 @@
         ],
         "controinteressati": [
           {
-            "nome": "della Fast Eat Italy s.r.l.",
+            "nome": "Fast Eat Italy s.r.l.",
             "avvocati": [
               "Mattia Matarazzo"
             ]
-          },
+          }
+        ],
+        "intervenienti": [
           {
-            "nome": "e con l'intervento di ad opponendum: della Meotto Giuseppe s.r.l.",
+            "nome": "Meotto Giuseppe s.r.l.",
             "avvocati": [
               "Massimo Carlin",
               "Alessia Carlin"
-            ]
+            ],
+            "intervento": "ad opponendum"
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 577/2026 del 23/11/2026",
         "file": "202600577_01.xml"
       }
@@ -1382,6 +1395,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 612/2026 del 01/12/2026",
         "file": "202600612_01.xml"
       }
@@ -1538,6 +1552,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 619/2026 del 09/12/2026",
         "file": "202600619_01.xml"
       }
@@ -1621,6 +1636,7 @@
             ]
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza breve n. 50/2025 del 28/01/2025",
         "file": "202500050_20.xml"
       }
@@ -1713,69 +1729,10 @@
             "avvocati": [
               "Alessandro Tudor"
             ]
-          },
-          {
-            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n. 446 del 27.5.2025 a firma del “Responsabile",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
-            "avvocati": []
-          },
-          {
-            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti tutti gli atti della causa",
-            "avvocati": []
-          },
-          {
-            "nome": "Relatore nell'udienza pubblica del giorno 9 febbraio 2026 la dott.ssa Manuela Sinigoi e uditi per la società ricorrente l’avv. Massimo Carlin e per il Comune in",
-            "avvocati": []
-          },
-          {
-            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO 1. Con ricorso introduttivo notificato e depositato il 29 maggio 2025 e successivo ricor",
-            "avvocati": []
-          },
-          {
-            "nome": "- il provvedimento gravato è stato adottato in violazione o elusione del giudicato formatosi sulla sentenza del Consiglio di Stato n. 2907 del 4 aprile 2025",
-            "avvocati": []
-          },
-          {
-            "nome": "- due operatori economici su tre di quelli che hanno chiesto il differimento del termine di presentazione delle offerte non hanno titolo a partecipare personalm",
-            "avvocati": []
-          },
-          {
-            "nome": "ii) è stata aggiudicata la concessione demaniale marittima con finalità turistico-ricreativa alla prima graduata, Fast Eat Italy s.r.l.. 4. L’affare è stato, qu",
-            "avvocati": []
-          },
-          {
-            "nome": "- il Comune – che ha, preliminarmente, rilevato l’improcedibilità del ricorso per la mancata evocazione in giudizio dei controinteressati e la mancata impugnazi",
-            "avvocati": []
-          },
-          {
-            "nome": "id., 20 maggio 2020, n. 3200",
-            "avvocati": []
-          },
-          {
-            "nome": "TAR Lazio, Roma, Sez. IV Ter, 8 ottobre 2025, n. 17242). Ne consegue che “il concorrente, il quale abbia impugnato gli atti della procedura di gara precedenti l",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 28 luglio 2015, n. 3708",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 4 giugno 2015, n. 2759, V, 9 marzo 2015, n. 1185",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 17 maggio 2012, n. 2826) a pena di improcedibilità per sopravvenuta carenza di interesse. Ciò in ragione del carattere inoppugnabile del provvedimento finale",
-            "avvocati": []
           }
         ],
         "controinteressati": [],
+        "versione": 2,
         "fonte": "Sentenza n. 65/2026 del 20/02/2026",
         "file": "202600065_01.xml"
       }
@@ -1882,33 +1839,10 @@
             "avvocati": [
               "Alessandro Tudor"
             ]
-          },
-          {
-            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n° 446 del 27.5.2025 a firma del “Responsabile",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
-            "avvocati": []
-          },
-          {
-            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti tutti gli atti della causa",
-            "avvocati": []
-          },
-          {
-            "nome": "Relatore nell'udienza pubblica del giorno 21 ottobre 2026 la dott.ssa Manuela Sinigoi e uditi la società ricorrente l’avv. Massimo Carlin e per il Comune intima",
-            "avvocati": []
-          },
-          {
-            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO Con atto in data 9 ottobre 2026, la società Pietro Ceiner S.n.c. di Pietro Ceiner & C. –",
-            "avvocati": []
           }
         ],
         "controinteressati": [],
+        "versione": 2,
         "fonte": "Sentenza n. 541/2026 del 23/10/2026",
         "file": "202600541_01.xml"
       }
@@ -1998,6 +1932,7 @@
           }
         ],
         "controinteressati": [],
+        "versione": 2,
         "fonte": "Sentenza n. 51/2026 del 14/02/2026",
         "file": "202600051_01.xml"
       }
@@ -2076,7 +2011,7 @@
       "parti_avvocati": {
         "ricorrenti": [
           {
-            "nome": "signor Giancarlo Gigante titolare dell’omonima ditta individuale",
+            "nome": "Giancarlo Gigante",
             "avvocati": [
               "Massimo Carlin"
             ]
@@ -2088,65 +2023,10 @@
             "avvocati": [
               "Alessandro Tudor"
             ]
-          },
-          {
-            "nome": "Ricorso in data 30/5/2025 e ricorso per motivi aggiunti in data 11/7/2025 per l'annullamento della determinazione n. 446 del 27.5.2025 a firma del “Responsabile",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti il ricorso, i motivi aggiunti e i relativi allegati",
-            "avvocati": []
-          },
-          {
-            "nome": "Visto l'atto di costituzione in giudizio del Comune di Lignano Sabbiadoro",
-            "avvocati": []
-          },
-          {
-            "nome": "Visti tutti gli atti della causa",
-            "avvocati": []
-          },
-          {
-            "nome": "Relatore nell'udienza pubblica del giorno 9 febbraio 2026 la dott.ssa Manuela Sinigoi e uditi per la parte ricorrente l’avv. Massimo Carlin e per il Comune inti",
-            "avvocati": []
-          },
-          {
-            "nome": "Ritenuto e considerato in fatto e diritto quanto segue. FATTO e DIRITTO 1. Con ricorso introduttivo notificato e depositato il 30 maggio 2025 e successivo ricor",
-            "avvocati": []
-          },
-          {
-            "nome": "- il provvedimento gravato è stato adottato in violazione o elusione del giudicato formatosi sulla sentenza del Consiglio di Stato n. 2907 del 4 aprile 2025",
-            "avvocati": []
-          },
-          {
-            "nome": "- due operatori economici su tre di quelli che hanno chiesto il differimento del termine di presentazione delle offerte non hanno titolo a partecipare personalm",
-            "avvocati": []
-          },
-          {
-            "nome": "- il Comune – che ha, preliminarmente, rilevato l’improcedibilità del ricorso per la mancata evocazione in giudizio dei controinteressati, la mancata impugnazio",
-            "avvocati": []
-          },
-          {
-            "nome": "id., 20 maggio 2020, n. 3200",
-            "avvocati": []
-          },
-          {
-            "nome": "TAR Lazio, Roma, Sez. IV Ter, 8 ottobre 2025, n. 17242). Ne consegue che “il concorrente, il quale abbia impugnato gli atti della procedura di gara precedenti l",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 28 luglio 2015, n. 3708",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 4 giugno 2015, n. 2759, V, 9 marzo 2015, n. 1185",
-            "avvocati": []
-          },
-          {
-            "nome": "V, 17 maggio 2012, n. 2826) a pena di improcedibilità per sopravvenuta carenza di interesse. Ciò in ragione del carattere inoppugnabile del provvedimento finale",
-            "avvocati": []
           }
         ],
         "controinteressati": [],
+        "versione": 2,
         "fonte": "Sentenza n. 62/2026 del 20/02/2026",
         "file": "202600062_01.xml"
       }
@@ -2232,6 +2112,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 542/2026 del 23/10/2026",
         "file": "202600542_01.xml"
       }
@@ -2282,7 +2163,7 @@
       "parti_avvocati": {
         "ricorrenti": [
           {
-            "nome": "Giardino di Paschetto Guerrino, Neri Roberto & C. s.a.s.",
+            "nome": "Giardino di Paschetto Guerrino",
             "avvocati": [
               "Simonetta Rottin",
               "Nausicaa De Nicolo"
@@ -2304,6 +2185,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 54/2026 del 14/02/2026",
         "file": "202600054_01.xml"
       }
@@ -2399,6 +2281,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 357/2026 del 05/08/2026",
         "file": "202600357_01.xml"
       }
@@ -2476,6 +2359,7 @@
             "non_costituito": true
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 53/2026 del 14/02/2026",
         "file": "202600053_01.xml"
       }
@@ -2625,15 +2509,19 @@
               "Maurizio Miculan",
               "Fabio Balducci Romano"
             ]
-          },
+          }
+        ],
+        "intervenienti": [
           {
-            "nome": "e con l'intervento di ad adiuvandum: Ditta Individuale Gigante Giancarlo",
+            "nome": "Ditta Individuale Gigante Giancarlo",
             "avvocati": [
               "Massimo Carlin",
               "Alessia Carlin"
-            ]
+            ],
+            "intervento": "ad adiuvandum"
           }
         ],
+        "versione": 2,
         "fonte": "Sentenza n. 620/2026 del 09/12/2026",
         "file": "202600620_01.xml"
       }
@@ -2724,92 +2612,35 @@
       "parti_avvocati": {
         "ricorrenti": [
           {
-            "nome": "ricorrente, fissando per la trattazione di merito del ricorso l’udienza pubblica del 23.9.2026. 8. Con atto di motivi aggiunti notificato il 10.8.2026 e deposit",
-            "avvocati": []
-          },
-          {
-            "nome": "violazione della lex specialis",
-            "avvocati": []
-          },
-          {
-            "nome": "carenza genetica del presupposto autorizzatorio",
-            "avvocati": []
-          },
-          {
-            "nome": "nullità o, comunque, inesistenza funzionale dell’autorizzazione sopravvenuta",
-            "avvocati": []
-          },
-          {
-            "nome": "insanabile illegittimità derivata degli atti di gara. Illegittimità derivata e caducazione degli atti di gara per mancanza originaria del titolo abilitativo”, d",
-            "avvocati": []
-          },
-          {
-            "nome": "- l’inammissibilità per mancata corretta integrazione del contraddittorio nei confronti del Comune di Lignano Sabbiadoro, al quale sarebbe stato notificato l’at",
-            "avvocati": []
-          },
-          {
-            "nome": "- l’inammissibilità per genericità dei motivi",
-            "avvocati": []
-          },
-          {
-            "nome": "- l’inammissibilità per difetto di interesse, in quanto l’eventuale accoglimento delle censure proposte avverso l’autorizzazione comunale non sarebbe idoneo a p",
-            "avvocati": []
-          },
-          {
-            "nome": "Tar Umbria sez I, 29.4.2024, n. 397",
-            "avvocati": []
-          },
-          {
-            "nome": "Tar Sicilia sez II, 22.5.2023 n. 1696). 19. Va preliminarmente chiarito che nella presente sede si controverte di una sub concessione di beni demaniali, come si",
-            "avvocati": []
-          },
-          {
-            "nome": "ii) “previa autorizzazione dell’autorità competente, può essere altresì affidata ad altri soggetti la gestione di attività secondarie nell’ambito della concessi",
-            "avvocati": []
-          },
-          {
-            "nome": "SSUU 15.4.2005 n. 7800",
-            "avvocati": []
-          },
-          {
-            "nome": "SSUU 16288/2024",
-            "avvocati": []
-          },
-          {
-            "nome": "Ad Plen 1.8.2011 n. 16). 19.7 La concessionaria, inoltre, non è qualificabile come organismo di diritto pubblico, soggetto come tale all’obbligo di esperire una",
-            "avvocati": []
-          },
-          {
-            "nome": "id 19170/2017). L’art. 7 c.p.a. ha in proposito perimetrato la giurisdizione amministrativa, delimitandola alle “controversie nelle quali si faccia questione di",
-            "avvocati": []
-          },
-          {
-            "nome": "maggiore onerosità economica del rito",
-            "avvocati": []
-          },
-          {
-            "nome": "corsia preferenziale per l’ottenimento di una celere decisione, con inevitabile rallentamento dei processi ordinari",
-            "avvocati": []
-          },
-          {
-            "nome": "dal carattere eccezionale del rito abbreviato, deriva come conseguenza immediata e diretta che le ipotesi in cui esso si applica sono tassative e di stretta int",
-            "avvocati": []
-          },
-          {
-            "nome": "Tar Abruzzo, Pescara, 14.1.2010, n. 17). 24.2 I motivi aggiunti si fondano sulla censura secondo cui l’autorizzazione del Comune di Lignano Sabbiadoro avrebbe d",
-            "avvocati": []
-          },
-          {
-            "nome": "- i primi e i secondi motivi aggiunti devono essere dichiarati inammissibili ex art. 35 comma 1 lett. b) c.p.a. per carenza di interesse ad agire. 26. Sussiston",
-            "avvocati": []
-          },
-          {
-            "nome": "- dichiara i motivi aggiunti inammissibili per difetto di interesse ad agire. Compensa integralmente le spese di lite. Ordina che la presente sentenza sia esegu",
-            "avvocati": []
+            "nome": "Nino Galasso",
+            "avvocati": [
+              "Andrea Cudini"
+            ]
           }
         ],
-        "resistenti": [],
-        "controinteressati": [],
+        "resistenti": [
+          {
+            "nome": "Lignano Sabbiadoro Gestioni S.p.A.",
+            "avvocati": [
+              "Luca De Pauli"
+            ]
+          }
+        ],
+        "controinteressati": [
+          {
+            "nome": "Gianni Paschetto",
+            "avvocati": [
+              "Alvise Cecchinato",
+              "Susanna Geremia"
+            ]
+          },
+          {
+            "nome": "Marco Paschetto",
+            "avvocati": [],
+            "non_costituito": true
+          }
+        ],
+        "versione": 2,
         "fonte": "Sentenza n. 518/2026 del 16/10/2026",
         "file": "202600518_01.xml"
       }
@@ -2844,6 +2675,6 @@
       "testi": []
     }
   },
-  "_salvato": "2026-12-12T09:59:29Z",
+  "_salvato": "2026-12-12T11:02:33Z",
   "versione_lettura": 2
 }
