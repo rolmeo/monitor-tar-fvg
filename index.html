@@ -551,10 +551,10 @@ function nomiParti(sr,ruolo){var pa=sr&&sr.parti_avvocati;if(!pa||!pa[ruolo])ret
 function secAvvocati(sr,cds){
   var pa=sr&&sr.parti_avvocati,x='';
   if(!pa){return '<div class="kv"><span class="k">Avvocati</span><span class="v">non disponibile<span class="avv">Compariranno con il primo provvedimento pubblicato</span></span></div>';}
-  [['ricorrenti',cds?'Appellante':'Ricorrente'],['resistenti','Contro'],['controinteressati','Nei confronti di']].forEach(function(r){
+  [['ricorrenti',cds?'Appellante':'Ricorrente'],['resistenti','Contro'],['controinteressati','Nei confronti di'],['intervenienti','Interveniente']].forEach(function(r){
     (pa[r[0]]||[]).forEach(function(p){
       var a=p.non_costituito?'non costituito':(p.avvocati&&p.avvocati.length?'Avv. '+p.avvocati.join(', '):'non disponibile');
-      x+='<div class="kv"><span class="k">'+esc(r[1])+'</span><span class="v">'+esc(p.nome)+'<span class="avv">'+esc(a)+'</span></span></div>';
+      x+='<div class="kv"><span class="k">'+esc(r[1]+(p.intervento?' '+p.intervento:''))+'</span><span class="v">'+esc(p.nome)+'<span class="avv">'+esc(a)+'</span></span></div>';
     });
   });
   if(pa.fonte)x+='<div class="kv"><span class="k">Fonte</span><span class="v"><span class="avv" style="margin:0">'+esc(pa.fonte)+'</span></span></div>';
