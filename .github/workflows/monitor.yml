@@ -1,86 +1,36 @@
 name: Monitor TAR Friuli
 
+# Dal 12/12/2026: un solo programma (monitor/ga_monitor.py), identico a quello del PC.
+# La memoria (file *_stato.json) sta nel repository e viene condivisa con il PC.
 on:
   schedule:
     - cron: '*/5 * * * *'
   workflow_dispatch:
 
+concurrency:
+  group: monitor-tar
+  cancel-in-progress: false
+
 jobs:
   monitor:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Ripristina stato provvedimenti
-        uses: actions/cache@v4
+      - name: Python
+        uses: actions/setup-python@v5
         with:
-          path: tar_stato.json
-          key: tar-stato-${{ github.run_id }}
-          restore-keys: |
-            tar-stato-
-
-      - name: Ripristina stato ricorsi TAR
-        uses: actions/cache@v4
-        with:
-          path: tar_ricorsi_stato.json
-          key: tar-ricorsi-stato-${{ github.run_id }}
-          restore-keys: |
-            tar-ricorsi-stato-
-
-      - name: Ripristina stato ricorsi CdS
-        uses: actions/cache@v4
-        with:
-          path: cds_ricorsi_stato.json
-          key: cds-ricorsi-stato-${{ github.run_id }}
-          restore-keys: |
-            cds-ricorsi-stato-
+          python-version: '3.12'
 
       - name: Installa dipendenze
-        run: pip install requests
+        run: pip install requests tzdata
 
-      - name: Monitora provvedimenti TAR
+      - name: Giro di monitoraggio
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GH_REPO: ${{ github.repository }}
-        run: python .github/workflows/monitor_tar_gh.py
-
-      - name: Monitora ricorsi TAR
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          GH_REPO: ${{ github.repository }}
-        run: python .github/workflows/monitor_ricorsi_gh.py
-
-      - name: Monitora ricorsi CdS
-        env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          GH_REPO: ${{ github.repository }}
-        run: python .github/workflows/monitor_cds_gh.py
-
-      - name: Salva stato provvedimenti
-        uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: tar_stato.json
-          key: tar-stato-${{ github.run_id }}
-
-      - name: Salva stato ricorsi TAR
-        uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: tar_ricorsi_stato.json
-          key: tar-ricorsi-stato-${{ github.run_id }}
-
-      - name: Salva stato ricorsi CdS
-        uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: cds_ricorsi_stato.json
-          key: cds-ricorsi-stato-${{ github.run_id }}
+        run: python monitor/ga_monitor.py
