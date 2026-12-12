@@ -610,7 +610,9 @@ function buildEventi(data){
       if(futura){ag.push(rowU);}else{pa.push(rowU);}
       var dtEv,strEv,tipoEv,tsItem=(r.ts_eventi&&r.ts_eventi[s])?r.ts_eventi[s]:null;
       /* "Discussione fissata" solo per l'elemento davvero nuovo (ha un timestamp proprio); le altre udienze restano alla data dell'udienza */
-      if(tsItem){dtEv=parseDate(tsItem.split(' ')[0])||dt;strEv=tsItem.split(' ')[0];tipoEv='Discussione fissata';}
+      /* Udienza con esito = udienza svolta: evento alla data dell'udienza, qualunque sia il momento della rilevazione */
+      if(d.esito&&dt<=oggi){dtEv=dt;strEv=d.data;tipoEv=/RINVI/i.test(d.esito)?'Udienza rinviata':(/DISCUSS/i.test(d.esito)?'Udienza discussa':'Udienza');}
+      else if(tsItem){dtEv=parseDate(tsItem.split(' ')[0])||dt;strEv=tsItem.split(' ')[0];tipoEv='Discussione fissata';}
       else if(r.data_rilevazione&&!(r.ts_eventi&&Object.keys(r.ts_eventi).length)){dtEv=parseDate(r.data_rilevazione.split(' ')[0])||dt;strEv=r.data_rilevazione.split(' ')[0];tipoEv='Discussione fissata';}
       else{dtEv=dt;strEv=d.data;tipoEv=dt>=oggi?'Udienza futura':'Udienza';}
       if(!(dt>=oggi&&!tsItem&&!r.data_rilevazione)){ /* le udienze future non rilevate stanno in Agenda */
