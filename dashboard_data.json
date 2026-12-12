@@ -1253,7 +1253,8 @@
           "data": "27/03/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600037_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600037_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600121&nomeFile=202600037_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600121_202600037_05.html"
         }
       ],
       "parti_avvocati": {
@@ -1352,7 +1353,8 @@
           "data": "01/12/2026",
           "esito": "DICHIARA INAMMISSIBILE",
           "file": "202600612_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600123&nomeFile=202600612_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600123&nomeFile=202600612_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600123_202600612_01.html"
         }
       ],
       "parti_avvocati": {
@@ -1486,7 +1488,8 @@
           "data": "09/12/2026",
           "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600619_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600619_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600619_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600126_202600619_01.html"
         },
         {
           "num": "46/2026",
@@ -1494,7 +1497,8 @@
           "data": "10/04/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600046_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600046_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600126&nomeFile=202600046_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600126_202600046_05.html"
         }
       ],
       "parti_avvocati": {
@@ -2580,7 +2584,8 @@
           "data": "09/12/2026",
           "esito": "RESPINGE DICHIARA INAMMISSIBILE IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE",
           "file": "202600620_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600620_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600620_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600125_202600620_01.html"
         },
         {
           "num": "40/2026",
@@ -2588,7 +2593,8 @@
           "data": "27/03/2026",
           "esito": "PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA",
           "file": "202600040_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600040_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600125&nomeFile=202600040_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600125_202600040_05.html"
         }
       ],
       "parti_avvocati": {
@@ -2703,7 +2709,8 @@
           "data": "16/10/2026",
           "esito": "CONVERSIONE DEL RITO DICHIARA INAMMISSIBILE DICHIARA DIFETTO DI GIURISDIZIONE",
           "file": "202600518_01.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600518_01.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600518_01.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600257_202600518_01.html"
         },
         {
           "num": "89/2026",
@@ -2711,7 +2718,8 @@
           "data": "21/07/2026",
           "esito": "RESPINGE FISSA UDIENZA PUBBLICA",
           "file": "202600089_05.xml",
-          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600089_05.xml&subDir=Provvedimenti"
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600257&nomeFile=202600089_05.xml&subDir=Provvedimenti",
+          "copia": "testi/TAR_202600257_202600089_05.html"
         }
       ],
       "parti_avvocati": {
@@ -2837,8 +2845,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "12/12/2026 10:58",
-  "ultimo_controllo": "12/12/2026 10:58",
+  "ultimo_aggiornamento": "12/12/2026 10:59",
+  "ultimo_controllo": "12/12/2026 10:59",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
