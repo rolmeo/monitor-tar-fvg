@@ -303,7 +303,8 @@ def aggiorna_parti(sede, anno, numero, voce, testi):
     """Legge parti e avvocati dal provvedimento piu' recente (solo se e' cambiato)."""
     attuale = voce.get("parti_avvocati") or {}
     candidati = [t for t in testi if t.get("file")]
-    if not candidati or attuale.get("file") == candidati[0]["file"]:
+    if not candidati or (attuale.get("file") == candidati[0]["file"] and
+                         attuale.get("versione") == ga_parsing.VERSIONE_PARTI):
         return
     nrg = ga_sito.nrg_breve(anno, numero)
     for t in candidati[:3]:
