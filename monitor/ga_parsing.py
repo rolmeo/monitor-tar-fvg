@@ -83,17 +83,34 @@ def estrai_dettaglio(pagina, anno, numero, fonte=None):
 # ------------------------------------------------------------
 # Intestazione del provvedimento: parti e avvocati
 # ------------------------------------------------------------
+# Fine dell'elenco delle parti: "per l'annullamento", "per la riforma", ... ovunque nella riga
 _FINE_PARTI = re.compile(
-    r"^per\s+(l[’']\s*|la\s+|il\s+|lo\s+|ottenere|quanto)", re.IGNORECASE)
+    r"\bper\s+(?:l[’']\s*(?:annullamento|accertamento|ottemperanza|esecuzione|ottenimento)|"
+    r"la\s+(?:riforma|declaratoria|revocazione|condanna|correzione|dichiarazione|sospensione)|"
+    r"il\s+risarcimento|ottenere|quanto\s+riguarda)",
+    re.IGNORECASE)
+# Rete di sicurezza: frasi tipiche del corpo del provvedimento
+_CORPO = re.compile(
+    r"^(?:vist[oaie]\b|relatore\b|relatrice\b|udit[oaie]\b|considerat[oaie]\b|ritenut[oaie]\b|"
+    r"rilevat[oaie]\b|premess[oaie]\b|osservat[oaie]\b|fatto\b|diritto\b|p\.\s*q\.\s*m|"
+    r"per\s+questi\s+motivi|il\s+tribunale|il\s+consiglio\s+di\s+stato|ha\s+pronunciato|"
+    r"\d+(?:\.\d+)*\.\s)", re.IGNORECASE)
+_INTERVENTO = re.compile(r"^e\s+con\s+l[’']\s*intervento\s+(?:di|del(?:la|lo|l[’']|i|gli|le)?)?\s*"
+                         r"(?:ad\s+(?:adiuvandum|opponendum)\s*:?\s*)?(?:di\s+|del(?:la|lo|i|gli|le)?\s+)?", re.IGNORECASE)
+_PARTE_PLAUSIBILE = re.compile(r"in\s+persona|rappresentat|difes|costituit|s\.?\s?r\.?\s?l|s\.?\s?p\.?\s?a|"
+                               r"s\.?\s?n\.?\s?c|s\.?\s?a\.?\s?s|comune|regione|ministero|signor|ente\b",
+                               re.IGNORECASE)
 _TESTATE = {
     "contro": "resistenti",
     "nei confronti": "controinteressati",
     "nei confronti di": "controinteressati",
 }
-_INIZIO = re.compile(r"propost[oaie]\s+(?:da(?:lla|llo|ll[’']|l|i|gli|lle)?)\s*:?(?:\s+|$)(.*)$", re.IGNORECASE | re.DOTALL)
-_ARTICOLO = re.compile(r"^(?:dalla\s+|la\s+|il\s+|lo\s+|l[’']\s*|i\s+|gli\s+|le\s+)?(?:societ[aà]\s+)?", re.IGNORECASE)
+_INIZIO = re.compile(r"\bpropost[oaie]\b\s*(?:(?:da(?:lla|llo|ll[’']|l|i|gli|lle)?)\b\s*:?)?\s*(.*)$", re.IGNORECASE | re.DOTALL)
+_ARTICOLO = re.compile(
+    r"^(?:(?:da(?:lla|llo|l|i|gli|lle)?|del(?:la|lo|i|gli|le)?|la|il|lo|i|gli|le)\s+|(?:dall|dell|l)[’']\s*)?"
+    r"(?:(?:signor[ae]?|sig\.(?:ra)?|dott\.(?:ssa)?|societ[aà])\s+)?", re.IGNORECASE)
 _FINE_NOME = re.compile(
-    r",\s*(?:in\s+persona|rappresentat|non\s+costituit|con\s+domicilio|difes|in\s+proprio|"
+    r",\s+(?=[a-zàèéìòù])|\s+titolare\b|\s+in\s+persona\b|,\s*(?:in\s+persona|rappresentat|non\s+costituit|con\s+domicilio|difes|in\s+proprio|"
     r"con\s+sede|corrente\s+in|c\.\s*f\.|p\.\s*iva|nella\s+qualit|quale\s|in\s+qualit)"
     r"|\s+\(|\s+non\s+costituit", re.IGNORECASE)
 _AVVOCATI = re.compile(
@@ -131,17 +148,27 @@ def _entita(testo):
     testo = testo.strip(" ;,.")
     if not testo:
         return None
+    intervento = None
+    m = re.match(r"ad\s+(adiuvandum|opponendum)\s*:?\s*", testo, re.IGNORECASE)
+    if m:
+        intervento = "ad " + m.group(1).lower()
+        testo = testo[m.end():]
     m = _FINE_NOME.search(testo)
     nome = testo[:m.start()] if m else testo
     nome = _ARTICOLO.sub("", nome).strip(" ,;")
-    if re.fullmatch(r"-?\s*omissis\s*-?", nome, re.IGNORECASE):
+    if re.search(r"omissis", nome, re.IGNORECASE):
         nome = "Omissis"
     if not nome:
         return None
     e = {"nome": nome[:160], "avvocati": _avvocati(testo)}
     if re.search(r"non\s+costituit", testo, re.IGNORECASE):
         e["non_costituito"] = True
+    if intervento:
+        e["intervento"] = intervento
     return e
+
+
+VERSIONE_PARTI = 2
 
 
 def estrai_parti(pagina):
@@ -150,21 +177,37 @@ def estrai_parti(pagina):
     ogni elemento {"nome": ..., "avvocati": [...], ("non_costituito": True)}.
     Restituisce None se l'intestazione non e' riconosciuta."""
     righe = testo_da_html(pagina)
-    sezioni = {"ricorrenti": [], "resistenti": [], "controinteressati": []}
+    sezioni = {"ricorrenti": [], "resistenti": [], "controinteressati": [], "intervenienti": []}
     corrente = None
-    for riga in righe:
+    for n, riga in enumerate(righe):
         if corrente is None:
+            # L'inizio e' solo nella riga "sul ricorso numero di registro generale ..."
+            if not re.search(r"registro\s+generale", riga, re.IGNORECASE):
+                continue
             m = _INIZIO.search(riga)
-            if m and re.search(r"ricors|appello", riga, re.IGNORECASE):
-                corrente = "ricorrenti"
-                if m.group(1).strip():
-                    sezioni[corrente].append(m.group(1))
-            continue
-        chiave = riga.lower().strip(" :;,")
-        if chiave in _TESTATE:
-            corrente = _TESTATE[chiave]
-            continue
-        if _FINE_PARTI.match(riga):
+            if not m:
+                continue
+            corrente = "ricorrenti"
+            riga = m.group(1)
+            if not riga.strip():
+                continue
+        else:
+            chiave = riga.lower().strip(" :;,")
+            if chiave in _TESTATE:
+                corrente = _TESTATE[chiave]
+                continue
+            if _CORPO.match(riga):
+                break
+            m = _INTERVENTO.match(riga)
+            if m:
+                corrente = "intervenienti"
+                riga = riga[m.end():]
+        fine = _FINE_PARTI.search(riga)
+        if fine:
+            resto = riga[:fine.start()]
+            # Es. "Ricorso in data 30/5/2025 e motivi aggiunti ... per l'annullamento": non e' una parte
+            if resto.strip() and _PARTE_PLAUSIBILE.search(resto):
+                sezioni[corrente].append(resto)
             break
         sezioni[corrente].append(riga)
     if corrente is None:
@@ -175,6 +218,13 @@ def estrai_parti(pagina):
         risultato[ruolo] = [e for e in (_entita(x) for x in testo.split(";")) if e]
     if not risultato["ricorrenti"]:
         return None
+    if not risultato["intervenienti"]:
+        del risultato["intervenienti"]
+    # Controllo di plausibilita': un nome di parte non e' una frase lunga
+    for ruolo in risultato:
+        if any(len(e["nome"]) > 140 for e in risultato[ruolo]):
+            return None
+    risultato["versione"] = VERSIONE_PARTI
     return risultato
 
 
