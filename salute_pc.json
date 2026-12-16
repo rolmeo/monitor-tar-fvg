@@ -1,6 +1,6 @@
 {
-  "errori_consecutivi": 2,
+  "errori_consecutivi": 3,
   "avviso_inviato": false,
-  "_salvato": "2026-12-16T19:15:42Z",
+  "_salvato": "2026-12-16T19:23:59Z",
   "ultimo_errore": "provvedimenti TAR: HTTPSConnectionPool(host='www.giustizia-amministrativa.it', port=443): Max retries exceeded with url: /web/tar-friuli-venezia-giulia/provvedimenti?p_p_id=it_indra_ga_institutional_area_JurisdictionalActivityAdministrativeActsWebPortlet_INSTANCE_bvja&p_p_lifecycle=2&p_p_state=norma"
 }
