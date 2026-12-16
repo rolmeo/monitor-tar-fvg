@@ -2655,7 +2655,7 @@
       "oggetto": "PRESA D’ATTO MODIFICA PLANIMETRIA ANTICIPATA OCCUPAZIONE STABILIMENTO BALNEARE «PORTOFINO» INDIVIDUATO AL PUD CON IL NUMERO 188",
       "parti": [
         "RICORRENTE | 20/11/2026 | ",
-        "RESISTENTE |  | ",
+        "RESISTENTE | 16/12/2026 | ",
         "CONTROINTERESSATO |  | ",
         "CONTROINTERESSATO | 23/11/2026 | "
       ],
@@ -2663,18 +2663,20 @@
         "ISTANZA DI FISSAZIONE UDIENZA | 2026000470 | RICORRENTE PRINCIPALE | 20/11/2026",
         "DOCUMENTI | 2026004129 | RICORRENTE PRINCIPALE | 20/11/2026",
         "RICORSO | 2026004128 | RICORRENTE PRINCIPALE | 20/11/2026",
+        "ATTO DI COSTITUZIONE | 2026004418 | AMMINISTRAZIONE INTIMATA | 16/12/2026",
         "ATTO DI COSTITUZIONE | 2026004146 | CONTROINTERESSATO | 23/11/2026"
       ],
       "discussioni": [],
       "provvedimenti_collegiali": [],
       "provvedimenti_monocratici": [],
-      "data_rilevazione": "23/11/2026 12:02",
+      "data_rilevazione": "16/12/2026 14:56",
       "ts_eventi": {
-        "ATTO DI COSTITUZIONE | 2026004146 | CONTROINTERESSATO | 23/11/2026": "23/11/2026 12:02"
+        "ATTO DI COSTITUZIONE | 2026004146 | CONTROINTERESSATO | 23/11/2026": "23/11/2026 12:02",
+        "ATTO DI COSTITUZIONE | 2026004418 | AMMINISTRAZIONE INTIMATA | 16/12/2026": "16/12/2026 14:56"
       },
       "testi": []
     }
   },
-  "_salvato": "2026-12-15T11:30:32Z",
+  "_salvato": "2026-12-16T13:57:00Z",
   "versione_lettura": 2
 }
