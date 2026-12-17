@@ -1,5 +1,5 @@
 {
-  "ultimo_ricorso": 508,
+  "ultimo_ricorso": 509,
   "anno_nuovi": 2026,
   "ricorsi_monitorati": [
     {
@@ -2678,8 +2678,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "17/12/2026 17:20",
-  "ultimo_controllo": "17/12/2026 17:20",
+  "ultimo_aggiornamento": "17/12/2026 17:25",
+  "ultimo_controllo": "17/12/2026 17:25",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -9759,6 +9759,6 @@
       "nomeFile": "202600019_40.xml"
     }
   ],
-  "ultima_variazione": "17/12/2026 17:14",
+  "ultima_variazione": "17/12/2026 17:25",
   "versione_monitor": "2026-12-12"
 }
