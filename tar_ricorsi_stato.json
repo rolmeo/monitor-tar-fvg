@@ -1,5 +1,5 @@
 {
-  "ultimo_numero": 507,
+  "ultimo_numero": 508,
   "ricorsi_monitorati": {
     "2026_99": {
       "nrg": "2026000099",
@@ -2677,6 +2677,6 @@
       "testi": []
     }
   },
-  "_salvato": "2026-12-16T19:35:10Z",
+  "_salvato": "2026-12-17T16:14:43Z",
   "versione_lettura": 2
 }
