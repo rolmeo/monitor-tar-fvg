@@ -2678,8 +2678,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "19/12/2026 12:59",
-  "ultimo_controllo": "19/12/2026 12:59",
+  "ultimo_aggiornamento": "19/12/2026 13:04",
+  "ultimo_controllo": "19/12/2026 13:04",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -8810,6 +8810,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "IN PARTE DICHIARA INAMMISSIBILE E IN PARTE RESPINGE RESPINGE SUI MOTIVI AGGIUNTI IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE   ",
       "nomeFile": "202600623_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600381",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "CC",
+      "dataUdienza": "21/10/2026",
+      "numProvvedimento": "202600626",
+      "dataPubblicazione": "19/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600626_20.xml"
     }
   ],
   "provvedimenti_monocratici": [
