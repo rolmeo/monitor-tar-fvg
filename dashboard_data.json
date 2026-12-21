@@ -2678,8 +2678,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "21/12/2026 07:26",
-  "ultimo_controllo": "21/12/2026 07:26",
+  "ultimo_aggiornamento": "21/12/2026 08:45",
+  "ultimo_controllo": "21/12/2026 08:45",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -8825,6 +8825,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "RESPINGE     ",
       "nomeFile": "202600626_20.xml"
+    },
+    {
+      "nrgFascicolo": "202500308",
+      "sezione": "1",
+      "parte": "LODOLO SOCIETÀ AGRICOLA SEMPLICE",
+      "tipoUdienza": "UP",
+      "dataUdienza": "05/11/2026",
+      "numProvvedimento": "202600627",
+      "dataPubblicazione": "21/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "IMPROCEDIBILE PER SOPRAVVENUTA CARENZA DI INTERESSE     ",
+      "nomeFile": "202600627_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
