@@ -1,5 +1,6 @@
 {
-  "errori_consecutivi": 0,
+  "errori_consecutivi": 1,
   "avviso_inviato": false,
-  "_salvato": "2026-12-26T20:22:04Z"
+  "_salvato": "2026-12-26T22:12:15Z",
+  "ultimo_errore": "provvedimenti TAR: errore dal sito (provvedimenti TAR): Si &egrave; verificato un errore non previsto. Si prega di riprovare."
 }
