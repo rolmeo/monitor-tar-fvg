@@ -57,12 +57,13 @@
         "24/03/2026 | CAMERA DI CONSIGLIO | DISCUSSO | DANIELE BUSICO | Giudizio Cautelare | 3"
       ],
       "provvedimenti_collegiali": [
+        "SENTENZA | BUSICO DANIELE | 28/12/2026 | 18/11/2026 | UP | DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE",
         "ORDINANZA CAUTELARE | BUSICO DANIELE | 27/03/2026 | 24/03/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
       "provvedimenti_monocratici": [
         "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 25/02/2026 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
       ],
-      "data_rilevazione": "18/11/2026 18:57",
+      "data_rilevazione": "28/12/2026 10:20",
       "ts_eventi": {
         "MEMORIA | 2026001230 | CONTROINTERESSATO | 21/03/2026": "21/03/2026 09:29",
         "MEMORIA | 2026001240 | RICORRENTE PRINCIPALE | 21/03/2026": "21/03/2026 11:24",
@@ -91,9 +92,19 @@
         "MEMORIA DI REPLICA | 2026003855 | RICORRENTE PRINCIPALE | 28/10/2026": "28/10/2026 15:23",
         "18/11/2026 | UDIENZA PUBBLICA |  | DANIELE BUSICO | Merito | 2": "12/11/2026 13:23",
         "ALTRO | 2026004075 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
-        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 2": "18/11/2026 18:57"
+        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 2": "18/11/2026 18:57",
+        "SENTENZA | BUSICO DANIELE | 28/12/2026 | 18/11/2026 | UP | DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE": "28/12/2026 10:20"
       },
       "testi": [
+        {
+          "num": "641/2026",
+          "tipo": "SENTENZA",
+          "data": "28/12/2026",
+          "esito": "DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE",
+          "file": "202600641_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600641_01.xml&subDir=Provvedimenti",
+          "avvisa": true
+        },
         {
           "num": "39/2026",
           "tipo": "ORDINANZA CAUTELARE",
@@ -2677,6 +2688,6 @@
       "testi": []
     }
   },
-  "_salvato": "2026-12-23T18:24:51Z",
+  "_salvato": "2026-12-28T09:20:40Z",
   "versione_lettura": 2
 }
