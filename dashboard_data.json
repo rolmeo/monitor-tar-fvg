@@ -58,12 +58,13 @@
         "24/03/2026 | CAMERA DI CONSIGLIO | DISCUSSO | DANIELE BUSICO | Giudizio Cautelare | 3"
       ],
       "provvedimenti_collegiali": [
+        "SENTENZA | BUSICO DANIELE | 28/12/2026 | 18/11/2026 | UP | DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE",
         "ORDINANZA CAUTELARE | BUSICO DANIELE | 27/03/2026 | 24/03/2026 | CC | RESPINGE FISSA UDIENZA PUBBLICA"
       ],
       "provvedimenti_monocratici": [
         "DECRETO CAUTELARE | MODICA DE MOHAC DI GRISI' CARLO | 25/02/2026 | ACCOGLIE FISSA CAMERA DI CONSIGLIO"
       ],
-      "data_rilevazione": "18/11/2026 18:57",
+      "data_rilevazione": "28/12/2026 10:20",
       "ts_eventi": {
         "MEMORIA | 2026001230 | CONTROINTERESSATO | 21/03/2026": "21/03/2026 09:29",
         "MEMORIA | 2026001240 | RICORRENTE PRINCIPALE | 21/03/2026": "21/03/2026 11:24",
@@ -92,9 +93,19 @@
         "MEMORIA DI REPLICA | 2026003855 | RICORRENTE PRINCIPALE | 28/10/2026": "28/10/2026 15:23",
         "18/11/2026 | UDIENZA PUBBLICA |  | DANIELE BUSICO | Merito | 2": "12/11/2026 13:23",
         "ALTRO | 2026004075 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
-        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 2": "18/11/2026 18:57"
+        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | DANIELE BUSICO | Merito | 2": "18/11/2026 18:57",
+        "SENTENZA | BUSICO DANIELE | 28/12/2026 | 18/11/2026 | UP | DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE": "28/12/2026 10:20"
       },
       "testi": [
+        {
+          "num": "641/2026",
+          "tipo": "SENTENZA",
+          "data": "28/12/2026",
+          "esito": "DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE",
+          "file": "202600641_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600641_01.xml&subDir=Provvedimenti",
+          "avvisa": true
+        },
         {
           "num": "39/2026",
           "tipo": "ORDINANZA CAUTELARE",
@@ -2678,8 +2689,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "28/12/2026 10:11",
-  "ultimo_controllo": "28/12/2026 10:11",
+  "ultimo_aggiornamento": "28/12/2026 10:21",
+  "ultimo_controllo": "28/12/2026 10:21",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -8915,6 +8926,141 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "DICHIARA INAMMISSIBILE RESPINGE    ",
       "nomeFile": "202600629_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600099",
+      "sezione": "1",
+      "parte": "MEOTTO GIUSEPPE S.R.L.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600641",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "BUSICO DANIELE",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE   ",
+      "nomeFile": "202600641_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600449",
+      "sezione": "1",
+      "parte": "I.V.",
+      "tipoUdienza": "CC",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600640",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600640_20.xml"
+    },
+    {
+      "nrgFascicolo": "202600453",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "CC",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600639",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600639_20.xml"
+    },
+    {
+      "nrgFascicolo": "202600383",
+      "sezione": "1",
+      "parte": "STABILIMENTO TRIESTINO DI SORVEGLIANZA E CHIUSURA S.R.L. A SOCIO UNICO",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600638",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE DICHIARA IMPROCEDIBILE    ",
+      "nomeFile": "202600638_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600388",
+      "sezione": "1",
+      "parte": "T.L.",
+      "tipoUdienza": "CC",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600637",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA BREVE",
+      "codiceTipoProvvedimento": "20",
+      "relatore": "MICELLI CLAUDIA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600637_20.xml"
+    },
+    {
+      "nrgFascicolo": "202500349",
+      "sezione": "1",
+      "parte": "R.STRADE SNC DI RUPIL NICOLA & C.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600636",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600636_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600400",
+      "sezione": "1",
+      "parte": "AMBU S.R.L.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600635",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600635_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600397",
+      "sezione": "1",
+      "parte": "MIDA SRL",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600634",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600634_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600105",
+      "sezione": "1",
+      "parte": "COMUNE DI AVIANO",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600633",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA INAMMISSIBILE RESPINGE    ",
+      "nomeFile": "202600633_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
@@ -9924,6 +10070,6 @@
       "nomeFile": "202600185_06.xml"
     }
   ],
-  "ultima_variazione": "23/12/2026 19:25",
+  "ultima_variazione": "28/12/2026 10:21",
   "versione_monitor": "2026-12-12"
 }
