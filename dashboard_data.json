@@ -2678,8 +2678,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "28/12/2026 10:01",
-  "ultimo_controllo": "28/12/2026 10:01",
+  "ultimo_aggiornamento": "28/12/2026 10:11",
+  "ultimo_controllo": "28/12/2026 10:11",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -8855,6 +8855,66 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "ACCOGLIE     ",
       "nomeFile": "202600628_20.xml"
+    },
+    {
+      "nrgFascicolo": "202600139",
+      "sezione": "1",
+      "parte": "ATI PITARS S.N.C. DI PITTARO PAOLO E F.LLI S.A.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600632",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600632_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600137",
+      "sezione": "1",
+      "parte": "GRUPPO MARTELLOZZO S.R.L.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600631",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600631_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600401",
+      "sezione": "1",
+      "parte": "MEDTRONIC ITALIA S.P.A.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "02/12/2026",
+      "numProvvedimento": "202600630",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "ACCOGLIE     ",
+      "nomeFile": "202600630_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600091",
+      "sezione": "1",
+      "parte": "ALLSTAR S.R.L.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600629",
+      "dataPubblicazione": "28/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "SINIGOI MANUELA",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "DICHIARA INAMMISSIBILE RESPINGE    ",
+      "nomeFile": "202600629_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
