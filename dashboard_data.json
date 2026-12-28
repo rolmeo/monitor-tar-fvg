@@ -1,5 +1,5 @@
 {
-  "ultimo_ricorso": 518,
+  "ultimo_ricorso": 519,
   "anno_nuovi": 2026,
   "ricorsi_monitorati": [
     {
@@ -104,7 +104,7 @@
           "esito": "DICHIARA IMPROCEDIBILE DICHIARA INAMMISSIBILE RESPINGE",
           "file": "202600641_01.xml",
           "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202600099&nomeFile=202600641_01.xml&subDir=Provvedimenti",
-          "avvisa": true
+          "copia": "testi/TAR_202600099_202600641_01.html"
         },
         {
           "num": "39/2026",
@@ -121,7 +121,7 @@
           {
             "nome": "Meotto Giuseppe s.r.l.",
             "avvocati": [
-              "Massimo Carlin",
+              "Massimo",
               "Alessia Carlin"
             ]
           }
@@ -140,11 +140,17 @@
             "avvocati": [
               "Mattia Matarazzo"
             ]
+          },
+          {
+            "nome": "Levante s.r.l.",
+            "avvocati": [
+              "Luca Fanotto"
+            ]
           }
         ],
         "versione": 2,
-        "fonte": "Ordinanza cautelare n. 39/2026 del 27/03/2026",
-        "file": "202600039_05.xml"
+        "fonte": "Sentenza n. 641/2026 del 28/12/2026",
+        "file": "202600641_01.xml"
       }
     },
     {
@@ -2689,8 +2695,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "28/12/2026 10:21",
-  "ultimo_controllo": "28/12/2026 10:21",
+  "ultimo_aggiornamento": "28/12/2026 10:31",
+  "ultimo_controllo": "28/12/2026 10:31",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -10070,6 +10076,6 @@
       "nomeFile": "202600185_06.xml"
     }
   ],
-  "ultima_variazione": "28/12/2026 10:21",
+  "ultima_variazione": "28/12/2026 10:31",
   "versione_monitor": "2026-12-12"
 }
