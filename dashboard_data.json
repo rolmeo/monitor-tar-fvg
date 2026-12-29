@@ -2695,8 +2695,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "29/12/2026 02:45",
-  "ultimo_controllo": "29/12/2026 02:45",
+  "ultimo_aggiornamento": "29/12/2026 08:46",
+  "ultimo_controllo": "29/12/2026 08:46",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -9067,6 +9067,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "DICHIARA INAMMISSIBILE RESPINGE    ",
       "nomeFile": "202600633_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600078",
+      "sezione": "1",
+      "parte": "D.V.I.",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600642",
+      "dataPubblicazione": "29/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "ACCOGLIE     ",
+      "nomeFile": "202600642_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
