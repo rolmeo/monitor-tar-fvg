@@ -2695,8 +2695,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "29/12/2026 14:46",
-  "ultimo_controllo": "29/12/2026 14:46",
+  "ultimo_aggiornamento": "29/12/2026 14:56",
+  "ultimo_controllo": "29/12/2026 14:56",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
@@ -9082,6 +9082,21 @@
       "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
       "esito": "ACCOGLIE     ",
       "nomeFile": "202600642_01.xml"
+    },
+    {
+      "nrgFascicolo": "202600224",
+      "sezione": "1",
+      "parte": "XXX_OMISSIS_XXX",
+      "tipoUdienza": "UP",
+      "dataUdienza": "18/11/2026",
+      "numProvvedimento": "202600643",
+      "dataPubblicazione": "29/12/2026",
+      "tipoProvvedimento": "SENTENZA",
+      "codiceTipoProvvedimento": "01",
+      "relatore": "MODICA DE MOHAC DI GRISI' CARLO",
+      "presidente": "MODICA DE MOHAC DI GRISI' CARLO",
+      "esito": "RESPINGE     ",
+      "nomeFile": "202600643_01.xml"
     }
   ],
   "provvedimenti_monocratici": [
