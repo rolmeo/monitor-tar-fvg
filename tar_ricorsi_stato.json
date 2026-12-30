@@ -1002,12 +1002,13 @@
         "22/10/2025 | CAMERA DI CONSIGLIO | DISCUSSO | MANUELA SINIGOI | Giudizio Cautelare | 21"
       ],
       "provvedimenti_collegiali": [
+        "SENTENZA | SINIGOI MANUELA | 30/12/2026 | 18/11/2026 | UP | DICHIARA INAMMISSIBILE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 21/07/2026 | 16/07/2026 | CC | RESPINGE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 02/03/2026 | 24/02/2026 | CC | RESPINGE",
         "ORDINANZA CAUTELARE | SINIGOI MANUELA | 29/10/2025 | 22/10/2025 | CC | PRENDE ATTO RINUNZIA ALLA ISTANZA CAUTELARE FISSA UDIENZA PUBBLICA"
       ],
       "provvedimenti_monocratici": [],
-      "data_rilevazione": "18/11/2026 18:57",
+      "data_rilevazione": "30/12/2026 13:20",
       "ts_eventi": {
         "MEMORIA EX ART.73 C.P.A. | 2026001663 | RICORRENTE PRINCIPALE | 04/05/2026": "04/05/2026 10:09",
         "04/06/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | ": "07/05/2026 07:38",
@@ -1038,9 +1039,19 @@
         "MEMORIA DI REPLICA | 2026003847 | AMMINISTRAZIONE INTIMATA | 28/10/2026": "28/10/2026 08:31",
         "18/11/2026 | UDIENZA PUBBLICA |  | MANUELA SINIGOI | Merito | 7": "12/11/2026 13:23",
         "ALTRO | 2026004076 | AMMINISTRAZIONE INTIMATA | 16/11/2026": "16/11/2026 19:33",
-        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 7": "18/11/2026 18:57"
+        "18/11/2026 | UDIENZA PUBBLICA | DISCUSSO | MANUELA SINIGOI | Merito | 7": "18/11/2026 18:57",
+        "SENTENZA | SINIGOI MANUELA | 30/12/2026 | 18/11/2026 | UP | DICHIARA INAMMISSIBILE": "30/12/2026 13:20"
       },
       "testi": [
+        {
+          "num": "644/2026",
+          "tipo": "SENTENZA",
+          "data": "30/12/2026",
+          "esito": "DICHIARA INAMMISSIBILE",
+          "file": "202600644_01.xml",
+          "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500479&nomeFile=202600644_01.xml&subDir=Provvedimenti",
+          "avvisa": true
+        },
         {
           "num": "81/2026",
           "tipo": "ORDINANZA CAUTELARE",
@@ -2694,6 +2705,6 @@
       "testi": []
     }
   },
-  "_salvato": "2026-12-30T07:10:11Z",
+  "_salvato": "2026-12-30T12:20:24Z",
   "versione_lettura": 2
 }
