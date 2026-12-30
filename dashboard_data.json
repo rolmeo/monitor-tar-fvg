@@ -1051,7 +1051,7 @@
           "esito": "DICHIARA INAMMISSIBILE",
           "file": "202600644_01.xml",
           "url": "https://mdp.giustizia-amministrativa.it/visualizza/?nodeRef=&schema=tar_ts&nrg=202500479&nomeFile=202600644_01.xml&subDir=Provvedimenti",
-          "avvisa": true
+          "copia": "testi/TAR_202500479_202600644_01.html"
         },
         {
           "num": "81/2026",
@@ -1118,8 +1118,8 @@
           }
         ],
         "versione": 2,
-        "fonte": "Ordinanza cautelare n. 81/2026 del 21/07/2026",
-        "file": "202600081_05.xml"
+        "fonte": "Sentenza n. 644/2026 del 30/12/2026",
+        "file": "202600644_01.xml"
       }
     },
     {
@@ -2706,8 +2706,8 @@
       "testi": []
     }
   ],
-  "ultimo_aggiornamento": "30/12/2026 13:21",
-  "ultimo_controllo": "30/12/2026 13:21",
+  "ultimo_aggiornamento": "30/12/2026 13:29",
+  "ultimo_controllo": "30/12/2026 13:29",
   "cds_ricorsi_monitorati": [
     {
       "nrg": "2025001750",
